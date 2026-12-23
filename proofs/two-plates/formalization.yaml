@@ -1,0 +1,137 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "Antipodal placement minimizes the Dirichlet energy of two plates in a ball"
+  description: >-
+    Two closed plates of radii α and β carry prescribed values s > 0 and zero.
+    Their centers are constrained to the concentric closed ball of radius b
+    inside the open ball of radius B > b in real Euclidean space. We minimize
+    weighted Dirichlet energy over functions with Lipschitz constant at most
+    one on the closed outer ball. Either plate may be a point, and a plate
+    meeting the outer sphere is truncated there. The weight is the exponential
+    of the negative of a finite nonnegative combination of squared distances
+    to concentric balls of radii at least b. Constant weight is included.
+    The centers p and q are feasible exactly when their separation is at least
+    α + β + s. If α + β + s ≤ 2b, the minimizing ordered pairs are precisely
+    the diameters of the inner ball. A comparison for radial obstacles gives
+    the non-strict inequalities. Strict decrease on opposite rays and strict
+    angular improvement at equal center norms give the equality case.
+    We also obtain a non-strict comparison for free-boundary condenser
+    capacity in the Sobolev class without a Lipschitz bound.
+  authors: ["Mohan Kolli"]
+  responsible_maintainers: ["Mohan Kolli"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.AP"]
+  msc2020: ["49Q10", "49J40", "31B15", "68V20"]
+
+sources:
+  - title: "Antipodal placement minimizes the Dirichlet energy of two plates in a ball"
+    authors: ["Mohan Kolli"]
+    id: "https://hexagonmath.org/2612.05601v1"
+    type: "paper"
+    relationship: "formalizes"
+    location: "Theorem 1, Corollaries 6 and 7, the capacity comparison in Section 6, Theorems 8 and 9"
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+    note: >-
+      Hexagon preprint of 21 December 2026. The paper and the proof developed
+      together. Section 9 discusses how the formal arguments differ from the text.
+  - title: "Sharp Dirichlet energy bounds for two-point oscillations of Lipschitz functions on nested balls"
+    authors: ["Mohan Kolli"]
+    id: "https://hexagonmath.org/2612.05614v1"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      The two-point problem motivated this comparison. The companion paper uses
+      the resulting classification. No result of that paper is assumed here.
+
+related_formalizations:
+  - id: "doi:10.5281/zenodo.25502511"
+    relationship: "adapts"
+    note: >-
+      The same author's Lean 4.33.1 release of the two-plates proof.
+      This port keeps its 114 mathematical modules, migrates to Lean 4.37.1,
+      and supplies independent statements for comparison against their proofs.
+  - id: "doi:10.5281/zenodo.25503497"
+    relationship: "other"
+    note: >-
+      The companion nested-balls development includes 103 of the same
+      weighted modules. Its additional estimates and numerical application
+      are outside this project.
+  - id: "https://github.com/lefttosolve2/open-math-agents/pull/294890"
+    relationship: "other"
+    note: >-
+      Earlier proposal by the same author on the Lieb–Oxford constant. The
+      question of sharp two-point oscillation grew out of this work. The
+      proposal did not contain the obstacle comparison or classification.
+
+status:
+  scope: >-
+    Seven compared theorems cover the radial obstacle comparison, plate
+    feasibility and uniqueness, the point application, the free-boundary
+    capacity comparison, strict outward motion, angular rigidity and the
+    classification of all minimizing placements. The proofs also include
+    supporting results on weak derivatives, penalization and the interval.
+    Strictness and the classification concern the unit Lipschitz plate
+    problem. The general obstacle and condenser comparisons are non-strict.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      framework: "Codex"
+      tool_setup: >-
+        Assisted with the mathematical derivations and literature search,
+        drafted the paper, wrote the Lean proofs and verification scripts,
+        and ported the code to Lean 4.37.1. Wrote the independent statements
+        and their correspondence with the proof modules.
+      prompting_notes: "Mohan Kolli directed the work."
+    - method: "agent"
+      models: ["Anthropic Claude", "Google Gemini"]
+      tool_setup: >-
+        Reviewed drafts of the paper. A review by Claude suggested the
+        condenser comparison. Both systems informed the exposition.
+  notes: >-
+    Mohan Kolli proposed studying the comparison separately and asked about
+    strict outward motion and equality. AI systems generated the proof code.
+    The Hexagon filing reported no part personally checked and understood by
+    the author at the time of submission.
+
+fidelity:
+  divergences: >-
+    Profiles are defined on the real line. Constant extension to negative
+    arguments preserves the monotonicity and Lipschitz hypotheses of the paper.
+    Shell radii above B are allowed and contribute zero on the domain.
+    The obstacle and capacity statements use the closure of the Lipschitz
+    gradient graph. Weighted.h1_ball_iff gives the interior distributional
+    characterization. For capacity, the proof uses strongly convergent graph
+    approximants in place of weak subsequential compactness. The capacity
+    comparison includes all real radius parameters, with the paper's physical
+    interpretation restricted to positive radii and separated plates.
+
+review:
+  status: "unchecked"
+  notes: >-
+    The paper received AI feedback from Claude, Gemini and Codex. The port
+    has had no separate specialist review. No human peer review is claimed.
+
+alignment:
+  namespace: "TwoPlates"
+  statements:
+    - {source: "Theorem 1", lean: "TwoPlates.obstacle_explicit", module: "Solution", status: "proved"}
+    - {source: "Corollary 6", lean: "TwoPlates.plate_comparison", module: "Solution", status: "proved"}
+    - {source: "Corollary 7", lean: "TwoPlates.diameter_minimum", module: "Solution", status: "proved"}
+    - {source: "Section 6, free-boundary capacity", lean: "TwoPlates.capacity_comparison", module: "Solution", status: "proved"}
+    - {source: "Theorem 8", lean: "TwoPlates.plates_strict", module: "Solution", status: "proved"}
+    - {source: "Theorem 9, angular strictness", lean: "TwoPlates.plate_strict_angular", module: "Solution", status: "proved"}
+    - {source: "Theorem 9, equality", lean: "TwoPlates.plate_minimum_iff", module: "Solution", status: "proved"}
+
+acknowledgements: >-
+  The proofs use Lean 4 and Mathlib. The original point comparison grew out
+  of work on the Lieb–Oxford problem at Left to Solve.

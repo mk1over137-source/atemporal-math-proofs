@@ -1,0 +1,26 @@
+Exact distance from tripartite GHZ states to the null cone
+Lean 4 proof and integer certificates
+Version 1.0.0
+Copyright 2026 Mohan Kolli
+https://orcid.org/0009-0008-0270-2045
+
+Original software is distributed under the Apache License 2.0. This covers
+the Lean files in this archive and the programs and certificate data in
+ghz-null-cone-supplement-v1.zip. The manuscript is a separate work.
+
+Lean and Mathlib are external dependencies with their own licenses.
+https://github.com/leanprover/lean4/tree/v4.33.1
+https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474
+
+OpenAI Codex generated the proofs, programs and certificates under
+Mohan Kolli's direction. Anthropic's Claude prepared this package.
+
+This port preserves the previous notice above. It contains the three-level
+Lean development and an independent statement module for Comparator.
+The certificate supplement stays in the original release.
+OpenAI Codex prepared the port under Mohan Kolli's direction.
+https://doi.org/10.5281/zenodo.25527022
+
+Current external dependencies include
+https://github.com/leanprover/lean4/tree/v4.37.1
+https://github.com/leanprover-community/mathlib4/tree/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf

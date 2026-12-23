@@ -1,0 +1,28 @@
+A verified refinement of Yong Li’s Lieb–Oxford bound — Lean 4 formalization
+Port of version 1.0.0 to Lean 4.37.1
+https://doi.org/10.5281/zenodo.25466960
+Copyright 2026 Mohan Kolli
+https://orcid.org/0009-0008-0270-2045
+
+Original software contributions are distributed under the Apache License 2.0.
+The accompanying paper is licensed separately under CC BY 4.0.
+The licenses and attribution of the following sources remain in force.
+
+Yong Li, A quantitative improvement of the ion-sphere gap in the
+three-dimensional Lieb–Oxford inequality, Hexagon 2612.02335v1.
+https://hexagonmath.org/2612.02335v1
+https://creativecommons.org/licenses/by/4.0/
+The Lean formalization adapts the argument, including alternate scalar
+and simplex calculations and a refined final numerical comparison.
+
+Gunnar K. Pálsson, The Lieb–Oxford Constant Lies Below the Ion-Sphere Value.
+https://arxiv.org/abs/2612.12980v1
+https://github.com/scatterer/lieb-oxford-lean-archive/tree/c44dd4d51b3d2249c03f167463e917bb937f8d40
+The port and adaptations retain the Apache License 2.0. PALSSON-NOTICE
+and PALSSON-ORIGINALS.txt preserve credits, modification history and
+upstream file hashes. LiJensenRadial, LiJensenSpatial, LiJensenCurve and
+LiVarianceDeficit also adapt portions of Pálsson’s calculations.
+
+OpenAI Codex assisted with research, derivations, implementation,
+verification and writing under Mohan Kolli’s direction. No endorsement
+by the cited authors is implied.

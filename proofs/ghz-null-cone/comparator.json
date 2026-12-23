@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GHZ.support_reduction",
+    "GHZ.nearest_mem",
+    "GHZ.nearest_error",
+    "GHZ.distance_exact",
+    "GHZ.normalized_distance_exact",
+    "GHZ.norm_ghz",
+    "GHZ.fidelity_upper",
+    "GHZ.fidelity_attained"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

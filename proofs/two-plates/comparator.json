@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TwoPlates.obstacle_explicit",
+    "TwoPlates.plate_comparison",
+    "TwoPlates.diameter_minimum",
+    "TwoPlates.capacity_comparison",
+    "TwoPlates.plates_strict",
+    "TwoPlates.plate_strict_angular",
+    "TwoPlates.plate_minimum_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

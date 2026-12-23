@@ -1,0 +1,190 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Sharp Dirichlet energy bounds for two-point oscillations of Lipschitz functions on nested balls"
+  description: >-
+    For a real function on a three-dimensional ball, fix a Lipschitz bound of one
+    and a positive difference s at two points of a smaller concentric ball.
+    How small can the Dirichlet energy be? We prove that the two points of
+    every minimizing triple are antipodal and characterize the functions up
+    to orthogonal motion and addition of a constant. A sequence of finite
+    convex programs computes the minimum in the limit, with explicit
+    error bounds. Fixing the poles reduces the list to a single program per
+    resolution. As s tends to zero, we identify the fourth coefficient of
+    the largest ratio of s cubed to normalized energy and the positive
+    fourth-order loss of the optimized Neumann estimate. An application gives
+    the Lieb–Oxford bound 1.450792758613765506.
+  authors: ["Mohan Kolli"]
+  responsible_maintainers: ["Mohan Kolli"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.AP", "math-ph"]
+  msc2020: ["46E35", "35J20", "31B15", "81V70", "68V20"]
+
+sources:
+  - title: "Sharp Dirichlet energy bounds for two-point oscillations of Lipschitz functions on nested balls"
+    authors: ["Mohan Kolli"]
+    id: "https://hexagonmath.org/2612.05614v1"
+    type: "paper"
+    relationship: "formalizes"
+    location: "Theorems 1, 5, 6 and 10, Corollaries 2 and 7 and the classification of minimizers"
+    license: "CC-BY-4.0"
+    note: "The paper and its Lean proof were developed together. The analytic regularity assumed in the alternative stress argument is outside this claim."
+  - title: "Antipodal placement minimizes the Dirichlet energy of two plates in a ball"
+    authors: ["Mohan Kolli"]
+    id: "https://hexagonmath.org/2612.05601v1"
+    type: "paper"
+    relationship: "background"
+    location: "Theorem 9"
+    note: "The point-plate equality case is used to classify minimizing pairs."
+  - title: "The Lieb–Oxford Constant Lies Below the Ion-Sphere Value"
+    authors: ["Gunnar K. Pálsson"]
+    id: "https://arxiv.org/abs/2612.12980v1"
+    type: "paper"
+    relationship: "background"
+    note: "Screening and closure for the application to probability laws. See the software attribution below."
+  - title: "On the Born–Infeld equation for electrostatic fields with a superposition of point charges"
+    authors: ["Denis Bonheure", "Francesca Colasuonno", "Juraj Földes"]
+    id: "https://doi.org/10.1007/s10231-018-0796-y"
+    location: "Lemmas 3.6 and 3.8"
+    type: "paper"
+    relationship: "background"
+    note: "The paper cites this precedent for the whole-space case."
+
+related_formalizations:
+  - id: "doi:10.5281/zenodo.25503497"
+    relationship: "adapts"
+    note: "The 362 proof modules in the original Lean 4.33.1 release are the source of this port."
+  - id: "doi:10.5281/zenodo.25502511"
+    relationship: "adapts"
+    note: "The nested-balls release includes 103 modules of the companion two-plates proof."
+  - id: "doi:10.5281/zenodo.25466960"
+    relationship: "adapts"
+    note: "The release for the Li adaptation includes versions of 74 earlier modules."
+  - id: "https://github.com/scatterer/lieb-oxford-lean-archive/tree/c44dd4d51b3d2249c03f167463e917bb937f8d40"
+    relationship: "adapts"
+    note: "The application uses 60 modules from Gunnar K. Pálsson's v1.1 archive under Apache 2.0."
+
+status:
+  scope: >-
+    The compared statements cover the local and optimal affine inequalities, the
+    expansion through fourth order and the optimized loss, finite-program
+    approximation and attainment, antipodal reduction, rigidity, symmetry and
+    the decimal law inequality. The conditional stress proof is separate.
+    The law result is an application. Stronger numerical bounds are known.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      framework: "Codex"
+      tool_setup: >-
+        Mohan Kolli directed the research. Codex assisted with derivations and
+        searches, drafted the manuscript and generated the Lean developments,
+        adaptation of upstream modules and verification scripts. Codex ported
+        the software to Lean 4.37.1 and prepared the Palomar comparison.
+    - method: "agent"
+      models: ["Anthropic Claude", "Google Gemini"]
+      tool_setup: "Draft reviews informed the presentation and classification of the minimizers."
+  spend_usd: "not tracked"
+
+fidelity:
+  divergences: >-
+    The discrete data quantify over positive quadrature rules with explicit
+    accuracy and coverage. Their existence is proved. The minimum uses an
+    anchored global Lipschitz representative, while the ratio and the final
+    classification use the closed-ball constraint in the paper. The
+    antipodal proof uses Gaussian comparison. It requires no regularity
+    assumption from the alternative stress proof. The separate statement
+    stubs in Challenge are excluded from the Solution count.
+
+review:
+  status: "self-assessed"
+  notes: >-
+    No independent human specialist review has been recorded. The author
+    reported no personal verification and understanding at the time of deposit.
+
+alignment:
+  namespace: "Neumann"
+  statements:
+    - source: "Theorem 1, local inequality"
+      lean: "Neumann.two_point"
+      module: "Paper"
+      status: "proved"
+    - source: "Corollary 2, optimized estimate"
+      lean: "Neumann.optimized"
+      module: "Paper"
+      status: "proved"
+    - source: "Theorem 1, affine optimality"
+      lean: "Neumann.best_affine"
+      module: "Paper"
+      status: "proved"
+    - source: "Theorem 1, fourth coefficient"
+      lean: "Neumann.small_gap_fourth_order"
+      module: "FourthGap"
+      status: "proved"
+    - source: "Theorem 1 and the comparison following Corollary 2, optimized loss"
+      lean: "Neumann.small_gap_optimized_loss"
+      module: "FourthGap"
+      status: "proved"
+    - source: "Theorem 5, existence of data"
+      lean: "Neumann.finiteData_exists"
+      module: "FiniteProgram"
+      status: "proved"
+    - source: "Theorem 5, positivity"
+      lean: "Neumann.gapMinimum_pos"
+      module: "FiniteGap"
+      status: "proved"
+    - source: "Theorem 5, greatest ratio"
+      lean: "Neumann.gapRatio_greatest"
+      module: "FiniteGap"
+      status: "proved"
+    - source: "Theorem 5, range of feasible gaps"
+      lean: "Neumann.gap_above_diameter"
+      module: "FiniteGap"
+      status: "proved"
+    - source: "Theorem 5, limit"
+      lean: "Neumann.finite_gap_optimum"
+      module: "FiniteGap"
+      status: "proved"
+    - source: "Theorem 5, error bounds"
+      lean: "Neumann.finite_gap_bounds"
+      module: "FiniteRate"
+      status: "proved"
+    - source: "Theorem 5, attainment in finite programs"
+      lean: "Neumann.finiteMinimum_mem"
+      module: "FiniteAttain"
+      status: "proved"
+    - source: "Theorem 6, antipodal reduction"
+      lean: "Neumann.heat_antipodal"
+      module: "HeatAntipodal"
+      status: "proved"
+    - source: "Corollary 7, limit"
+      lean: "Neumann.heat_pinned_limit"
+      module: "HeatAntipodal"
+      status: "proved"
+    - source: "Corollary 7, error bounds"
+      lean: "Neumann.heat_pinned_bounds"
+      module: "HeatAntipodal"
+      status: "proved"
+    - source: "Theorem 6, classification"
+      lean: "Neumann.minimizer_classification"
+      module: "RotationClassification"
+      status: "proved"
+    - source: "Theorem 6, pole symmetries"
+      lean: "Neumann.pole_symmetries"
+      module: "RotationClassification"
+      status: "proved"
+    - source: "Theorem 10, probability laws"
+      lean: "Neumann.Endpoint.lieb_oxford"
+      module: "GlobalBound"
+      status: "proved"
+
+acknowledgements: >-
+  The two-point question grew from Left to Solve proposal 294890.
+  The upstream code and earlier releases are credited in NOTICE.

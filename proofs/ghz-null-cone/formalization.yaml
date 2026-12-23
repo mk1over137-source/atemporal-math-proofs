@@ -1,0 +1,182 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Exact distance from the three-level GHZ state to the null cone"
+  description: >-
+    How close can a complex tensor that local determinant-one transformations
+    can drive to zero come to the three-level Greenberger–Horne–Zeilinger state?
+    The null cone is defined using Euclidean orbit closure under SL(3,C) cubed.
+    In the Frobenius norm the squared distance to this cone is 1/2 for the
+    unnormalized diagonal tensor D and 1/6 for the unit vector D/sqrt(3).
+    Subtracting 1/4 from the eight entries of D on the first two levels of
+    all three factors gives an explicit nearest tensor to D. Among unit null
+    tensors, the maximum squared overlap with the unit GHZ vector is 5/6.
+    The proof characterizes the entire null cone by a single support pattern
+    up to local unitary transformations and permutations of the three factors.
+  authors: ["Mohan Kolli"]
+  responsible_maintainers: ["Mohan Kolli"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["quant-ph", "math.RT", "math.AG"]
+  msc2020: ["81P40", "15A69", "14L24", "68V20"]
+
+sources:
+  - title: "Exact Distance from Tripartite GHZ States to the Null Cone in Local Dimensions Three and Four"
+    authors: ["Mohan Kolli"]
+    id: "https://hexagonmath.org/2612.05987v1"
+    type: "paper"
+    relationship: "formalizes"
+    location: "Theorem 1 in dimension three, except the classification of all nearest points, and Lemma 2"
+    note: >-
+      Sections 1–6 concern three levels. Section 12 states the boundary between
+      the Lean proof and the results that remain on paper. Hexagon published
+      the preprint on 22 December 2026 without peer review.
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+  - title: "Arithmetic tensor geometry"
+    authors: ["OpenAI"]
+    id: "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex"
+    type: "paper"
+    relationship: "background"
+    location: "Theorems 1.1 and 2.1"
+    note: "The approximation model that led to the question, as described in Section 12 of the GHZ paper."
+  - title: "Simultaneous composite two-error tensor cuts via cyclotomic companion factorization and exact beyond-flattening tensor and slice rank bounds"
+    authors: ["Aditya Reddy Pullagurla"]
+    id: "https://zenodo.org/records/25188615"
+    type: "paper"
+    relationship: "background"
+    location: "Theorem 9(1) and Section 5"
+    note: >-
+      The question about three directions led to this separate distance problem.
+      The arithmetic question remains outside these results.
+  - title: "Alternating minimization, scaling algorithms, and the null-cone problem from invariant theory"
+    authors: ["P. Bürgisser", "A. Garg", "R. Oliveira", "M. Walter", "A. Wigderson"]
+    id: "arXiv:1711.08039v1"
+    type: "paper"
+    relationship: "background"
+    location: "Proposition 4.2"
+    note: "The support criterion used for context. Lean derives the needed weights from a contracting sequence."
+  - title: "Classification of mixed three-qubit states"
+    authors: ["A. Acín", "D. Bruß", "M. Lewenstein", "A. Sanpera"]
+    id: "doi:10.1103/PhysRevLett.87.040401"
+    type: "paper"
+    relationship: "background"
+    note: "Earlier work on the binary overlap problem that motivates the construction on two levels."
+  - title: "Characterizing multipartite entanglement classes via higher-dimensional embeddings"
+    authors: ["C. Ritz", "C. Spee", "O. Gühne"]
+    id: "doi:10.1088/1751-8121/ab2f54"
+    type: "paper"
+    relationship: "background"
+    note: "Binary overlap precedent and the witness framework discussed in Sections 1 and 12."
+  - title: "An algebraic-geometric characterization of tripartite entanglement"
+    authors: ["M. Gharahi", "S. Mancini"]
+    id: "doi:10.1103/PhysRevA.104.042402"
+    type: "paper"
+    relationship: "background"
+    location: "Equations (19), (21) and (26)"
+    note: >-
+      Related qutrit state up to invertible local filtering. The paper
+      distinguishes this equivalence from local unitary equivalence.
+
+related_formalizations:
+  - id: "doi:10.5281/zenodo.25527022"
+    relationship: "adapts"
+    note: >-
+      This repository ports all 36 Lean proof modules of version 1.0.0, released
+      by Mohan Kolli for Lean 4.33.1, to Lean 4.37.1. The eight statements are
+      selected from the same development. The integer supplement for four
+      levels stays in the original record.
+
+status:
+  scope: >-
+    Lean proves the support equivalence in both directions, the two exact
+    distances, the explicit nearest example and the sharp fidelity bound
+    including attainment for three levels. The classification of all
+    optimizers, Corollary 6 on grouped tensor powers and dimension four lie
+    outside this formalization. The original four-level proof relies on a
+    written reduction and separately checked integer certificates.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      framework: "Codex"
+      tool_setup: >-
+        Developed the arguments, drafted the manuscript, searched the literature,
+        and generated the original Lean proofs, software and certificates.
+        Ported the three-level proofs to Lean 4.37.1 and prepared the
+        Challenge, Solution, documentation and metadata.
+      prompting_notes: "Mohan Kolli directed the research and requested attempts to disprove the conjecture."
+    - method: "agent"
+      models: ["Anthropic Claude"]
+      tool_setup: "Edited the published preprint and prepared the original release package."
+  spend_usd: "not tracked"
+  notes: >-
+    The preprint identifies GPT-6 through Codex for the 20 December draft.
+    The model behind every individual step was not recorded. The source of
+    the suggestion of a common distance in every dimension remains unknown.
+
+fidelity:
+  divergences: >-
+    The support proof uses two-row unitary rotations for compression.
+    The paper uses Gram–Schmidt. The binary estimate sums discarded mass
+    instead of using the determinant argument in the text. These changes
+    preserve the stated conclusions and add no hypotheses. The metric
+    infimum ranges over the entire null cone. Only the overlap optimization
+    restricts the competitor to the unit sphere. The eight placeholders
+    in the independent Challenge are excluded from the Solution proof count.
+
+review:
+  status: "self-assessed"
+  notes: >-
+    The port was checked by the coding agent against the published Lean
+    signatures and the paper. No separate human specialist review has
+    been recorded. Hexagon lists no part as personally checked and
+    understood by the author at the time of deposit.
+
+alignment:
+  namespace: "GHZ"
+  statements:
+    - source: "Lemma 2"
+      lean: "GHZ.support_reduction"
+      module: "Solution"
+      status: "proved"
+      note: "All six orders of the factors are allowed."
+    - source: "Theorem 1, membership of R3"
+      lean: "GHZ.nearest_mem"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, squared error of R3"
+      lean: "GHZ.nearest_error"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, distance from D3"
+      lean: "GHZ.distance_exact"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, distance from g3"
+      lean: "GHZ.normalized_distance_exact"
+      module: "Solution"
+      status: "proved"
+    - source: "Section 1, normalization of g3"
+      lean: "GHZ.norm_ghz"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, squared overlap upper bound in dimension three"
+      lean: "GHZ.fidelity_upper"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, attainment of squared overlap in dimension three"
+      lean: "GHZ.fidelity_attained"
+      module: "Solution"
+      status: "proved"
+
+acknowledgements: >-
+  The proof relies on Lean and Mathlib. The arithmetic work of OpenAI and
+  Pullagurla motivated a different geometric question. Novelty and priority
+  of the geometric result are not asserted here.

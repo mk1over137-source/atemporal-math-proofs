@@ -1,0 +1,53 @@
+Sharp Dirichlet energy bounds for two-point oscillations of Lipschitz functions on nested balls
+Port of version 1.0.0 to Lean 4.37.1
+https://doi.org/10.5281/zenodo.25503497
+Copyright 2026 Mohan Kolli
+https://orcid.org/0009-0008-0270-2045
+
+The software and adaptations are distributed under the Apache License 2.0.
+The manuscript is a separate work.
+
+This port preserves the 362 original proof modules in a flat directory,
+adapts them to the Lean module system and updated Mathlib, and collects
+the definitions used in Challenge in NestedDefinitions.lean on the
+Solution side. All 60 Pálsson modules are adapted in this port.
+PALSSON-NOTICE and PALSSON-ORIGINALS.txt preserve the v1.0.0 history.
+Their counts and paths refer to that release. ORIGINALS.txt is reproduced
+here as PALSSON-ORIGINALS.txt. See LICENSE for the terms.
+
+Lean and Mathlib are external dependencies.
+https://github.com/leanprover/lean4/tree/v4.37.1
+https://github.com/leanprover-community/mathlib4/tree/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+OpenAI Codex assisted with this port under Mohan Kolli’s direction.
+
+Original v1.0.0 notice follows.
+
+Sharp Dirichlet energy bounds for two-point oscillations of Lipschitz functions on nested balls — Lean 4 formalization
+Version 1.0.0
+Copyright 2026 Mohan Kolli
+https://orcid.org/0009-0008-0270-2045
+
+Original software is distributed under Apache License 2.0.
+The manuscript is a separate work.
+
+60 proof modules from Gunnar K. Pálsson's v1.1 archive are distributed
+under the upstream Apache 2.0 license. 24 are unchanged and 36 were
+ported to the pinned toolchain. See global/palsson/LICENSE, NOTICE and
+ORIGINALS.txt for attribution and provenance.
+https://github.com/scatterer/lieb-oxford-lean-archive/tree/c44dd4d51b3d2249c03f167463e917bb937f8d40
+
+Versions of 74 earlier modules were distributed with the Yong Li
+formalization and 103 weighted modules are from the Two Plates
+development. The two software releases and their notices are at:
+https://doi.org/10.5281/zenodo.25466960
+https://doi.org/10.5281/zenodo.25502511
+
+Lean and Mathlib are external dependencies with their own licenses.
+https://github.com/leanprover/lean4/tree/v4.33.1
+https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474
+
+OpenAI Codex assisted with derivations and searches, drafted the
+manuscript, generated the proofs and verification scripts, and assisted
+with the Pálsson port under Mohan Kolli's direction. Claude and Gemini
+reviews informed the exposition and the classification of minimizers.

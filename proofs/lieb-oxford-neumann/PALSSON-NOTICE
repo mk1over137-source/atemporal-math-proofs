@@ -1,0 +1,17 @@
+The Lieb–Oxford Constant Lies Below the Ion-Sphere Value
+Gunnar K. Pálsson, 2026
+https://arxiv.org/abs/2612.12980v1
+https://github.com/scatterer/lieb-oxford-lean-archive/tree/c44dd4d51b3d2249c03f167463e917bb937f8d40
+
+This directory contains the 60 proof modules from the v1.1 archive
+needed by this development. They are distributed under the accompanying
+Apache License 2.0. ORIGINALS.txt gives the SHA-256 of each file in
+the original lean/src directory and identifies 24 unchanged files and
+36 files ported to Lean and Mathlib 4.33.1 from 4.36.0.
+
+The port by mk1over137-source (ORCID 0009-0008-0270-2045), assisted by
+OpenAI Codex, adjusts imports, lemma names, implicit arguments, instance
+inference, simplification and tactic proofs for the pinned toolchain.
+Changed files are marked at the top. No upstream challenge statements or
+certification records are included. The project runs its own checks on
+the port. Its revised bound is a result of the combined development.

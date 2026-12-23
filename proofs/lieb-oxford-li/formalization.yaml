@@ -1,0 +1,136 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A Lean proof of Yong Li’s Lieb–Oxford bound and a numerical refinement"
+  description: >-
+    Let P be a joint probability law of N points in three-dimensional Euclidean
+    space. Assume its coordinate marginals sum to a measure with nonnegative
+    integrable density ρ. The direct Coulomb energy of ρ is at most the expected
+    pair repulsion under P plus C times the integral of ρ to the power 4/3,
+    where C = (9/10 − 6095/10^10)(4π/3)^(1/3) < 1.450791776106. All three
+    energies are nonnegative extended integrals. The proof allows N = 0 and
+    infinite energies. It adapts Yong Li’s argument using Gunnar K. Pálsson’s
+    formalization of screening and closure. Retaining the exact oscillation
+    constant and changing one tangent in the final inequality gives a slightly
+    smaller coefficient than the one stated by Li. The optimal constant remains
+    unknown.
+  authors: ["Mohan Kolli"]
+  responsible_maintainers: ["Mohan Kolli"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math-ph", "math.AP"]
+  msc2020: ["81V70", "26D15"]
+
+sources:
+  - title: "A Lean proof of Yong Li’s Lieb–Oxford bound and a numerical refinement"
+    authors: ["Mohan Kolli"]
+    id: "https://hexagonmath.org/2612.05146v1"
+    type: "paper"
+    relationship: "formalizes"
+    location: "Section 1, Theorem 1 and Corollary 2"
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+    note: >-
+      Corollary 2 supplies the law inequality at the refined coefficient.
+      The coefficient comparison and nonnegativity of the density term yield
+      the inequality with the larger coefficient of Theorem 1.
+  - title: "A quantitative improvement of the ion-sphere gap in the three-dimensional Lieb–Oxford inequality"
+    authors: ["Yong Li"]
+    id: "https://hexagonmath.org/2612.02335v1"
+    type: "paper"
+    location: "Theorem 1 and Sections 2 through 6"
+    relationship: "adapts"
+    license: "CC-BY-4.0"
+    note: >-
+      Li supplied the variance, oscillation, packing and overlap argument.
+      The formal proof uses a polynomial majorant for packing and applies
+      pointwise tangents before averaging. It changes the last numerical estimate.
+  - title: "The Lieb–Oxford Constant Lies Below the Ion-Sphere Value"
+    authors: ["Gunnar K. Pálsson"]
+    id: "https://arxiv.org/abs/2612.12980v1"
+    type: "paper"
+    relationship: "adapts"
+    note: >-
+      Screening, normalization and the extension from regular densities to
+      general laws use Pálsson’s accompanying Lean development.
+  - title: "Lieb–Oxford inequality, optimal constant"
+    id: "https://lefttosolve.com/physics/p/lieb-oxford-inequality-optimal-constant"
+    type: "web discussion"
+    relationship: "background"
+    note: "The problem and the earlier Neumann proposal prompted the comparison with Li’s bound."
+  - title: "Two-point Neumann proposal for the Lieb–Oxford constant"
+    authors: ["mk1over137-source"]
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/294890"
+    type: "web discussion"
+    relationship: "background"
+    note: "Earlier Neumann proposal. The subsequent Lean work on this question supplied shared modules."
+related_formalizations:
+  - id: "https://github.com/scatterer/lieb-oxford-lean-archive/tree/c44dd4d51b3d2249c03f167463e917bb937f8d40"
+    relationship: "adapts"
+    note: "60 modules from Pálsson’s v1.1 archive, plus portions of four additional calculations. See NOTICE."
+  - id: "https://doi.org/10.5281/zenodo.25466960"
+    relationship: "adapts"
+    note: "Original Lean 4.33.1 release for this paper. This port includes the dependencies of the unconditional result."
+
+status:
+  scope: >-
+    Both the exact and rounded law inequalities, together with the strict
+    comparison of coefficients. The separate conditional scalar calculation
+    in Section 9 is outside this entry.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "YongLi.lieb_oxford_exact"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "YongLi.coefficient_comparison"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "YongLi.lieb_oxford"
+      file: "LiUnconditional.lean"
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Under Mohan Kolli’s direction, Codex assisted with research, derivations,
+        writing the formalization, adapting Pálsson’s code and verifying the
+        original Lean release.
+    - method: "agent"
+      framework: "OpenAI Codex"
+      models: ["GPT-6"]
+      tool_setup: >-
+        Codex ported the proof to Lean 4.37.1, made the endpoint checks
+        explicit as Comparator statements and prepared the verification files.
+fidelity:
+  divergences: >-
+    The law is stated for all finite N and allows infinite energy.
+    Li states his theorem for N at least one and finite integral of ρ to
+    the power 4/3. Kolli’s paper already includes these extra cases.
+    The precise coefficient is smaller than Li’s stated one. The proof
+    does not require a regularization hypothesis on the input law.
+review:
+  status: "unchecked"
+  notes: >-
+    The Lean port has no independent specialist review. Hexagon published
+    the preprint on 21 December 2026. Publication there is subject to moderation.
+alignment:
+  namespace: "YongLi"
+  statements:
+    - source: "Corollary 2, exact law"
+      lean: "YongLi.lieb_oxford_exact"
+      module: "Solution"
+      status: "proved"
+    - source: "Corollary 2, numerical comparison"
+      lean: "YongLi.coefficient_comparison"
+      module: "Solution"
+      status: "proved"
+    - source: "Corollary 2, rounded law"
+      lean: "YongLi.lieb_oxford"
+      module: "LiUnconditional"
+      status: "proved"

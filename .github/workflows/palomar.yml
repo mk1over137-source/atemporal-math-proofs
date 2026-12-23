@@ -1,0 +1,54 @@
+name: Palomar check
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ghz-null-cone:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@da3848c7ad9afbcc0b500209447885d2578bd38a
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: da3848c7ad9afbcc0b500209447885d2578bd38a
+      request_id: ghznullcone1
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"proofs/ghz-null-cone","comparator_config_path":"proofs/ghz-null-cone/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+
+  two-plates:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@da3848c7ad9afbcc0b500209447885d2578bd38a
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: da3848c7ad9afbcc0b500209447885d2578bd38a
+      request_id: twoplates001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"proofs/two-plates","comparator_config_path":"proofs/two-plates/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+
+  lieb-oxford-li:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@da3848c7ad9afbcc0b500209447885d2578bd38a
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: da3848c7ad9afbcc0b500209447885d2578bd38a
+      request_id: lieboxfordli
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"proofs/lieb-oxford-li","comparator_config_path":"proofs/lieb-oxford-li/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+
+  lieb-oxford-neumann:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@da3848c7ad9afbcc0b500209447885d2578bd38a
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: da3848c7ad9afbcc0b500209447885d2578bd38a
+      request_id: nestedballs1
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"proofs/lieb-oxford-neumann","comparator_config_path":"proofs/lieb-oxford-neumann/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'

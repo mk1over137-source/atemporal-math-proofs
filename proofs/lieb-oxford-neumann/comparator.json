@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Neumann.two_point",
+    "Neumann.optimized",
+    "Neumann.best_affine",
+    "Neumann.small_gap_fourth_order",
+    "Neumann.small_gap_optimized_loss",
+    "Neumann.finiteData_exists",
+    "Neumann.gapMinimum_pos",
+    "Neumann.gapRatio_greatest",
+    "Neumann.gap_above_diameter",
+    "Neumann.finite_gap_optimum",
+    "Neumann.finite_gap_bounds",
+    "Neumann.finiteMinimum_mem",
+    "Neumann.heat_antipodal",
+    "Neumann.heat_pinned_limit",
+    "Neumann.heat_pinned_bounds",
+    "Neumann.minimizer_classification",
+    "Neumann.pole_symmetries",
+    "Neumann.Endpoint.lieb_oxford"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

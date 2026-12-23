@@ -1,0 +1,35 @@
+The Lieb–Oxford Constant Lies Below the Ion-Sphere Value
+Gunnar K. Pálsson, 2026
+https://arxiv.org/abs/2612.12980v1
+https://github.com/scatterer/lieb-oxford-lean-archive/tree/c44dd4d51b3d2249c03f167463e917bb937f8d40
+
+Port to Lean 4.37.1, December 2026
+All 60 LO*.lean files have new module headers, visibility declarations
+and modification notices. Further changes adapt argument order, explicit
+measurability evidence, theorem names, differentiation API, simplification
+and documentation to Lean and Mathlib 4.37.1. The accompanying Apache
+License 2.0 applies. The file names and statuses in PALSSON-ORIGINALS.txt
+describe the historical comparison below. All source hashes there refer
+to Pálsson’s archive.
+
+Historical notice from the Lean 4.33.1 release follows.
+The original ORIGINALS.txt is now named PALSSON-ORIGINALS.txt.
+
+This directory contains the 60 proof modules from the v1.1 archive
+needed by this development. They are distributed under the accompanying
+Apache License 2.0. ORIGINALS.txt gives the SHA-256 of each file in
+the original lean/src directory and identifies 15 unchanged files and
+45 files adapted to Lean and Mathlib 4.33.1 from 4.36.0.
+
+The port by mk1over137-source (ORCID 0009-0008-0270-2045), assisted by
+OpenAI Codex, adjusts imports, lemma names, implicit arguments, instance
+inference, simplification and tactic proofs for the pinned toolchain.
+Changed files are marked at the top. No upstream challenge statements or
+certification records are included. The project runs its own checks on
+the port. Its revised bound is a result of the combined development.
+
+The December 2026 review by mk1over137-source, assisted by OpenAI
+Codex, also added documentation, removed redundant instance parameters
+and split the L7 proof into named supporting lemmas. The status in
+ORIGINALS.txt reflects all modifications since the v1.1 archive,
+including files changed only to improve documentation.
