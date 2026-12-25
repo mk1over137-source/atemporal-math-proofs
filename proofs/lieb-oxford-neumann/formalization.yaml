@@ -6,7 +6,11 @@ project:
   description: >-
     For a real function on a three-dimensional ball, fix a Lipschitz bound of one
     and a positive difference s at two points of a smaller concentric ball.
-    How small can the Dirichlet energy be? We prove that the two points of
+    How small can the Dirichlet energy be? For inner radius b and outer
+    radius B, we prove both the affine and optimized two-point energy bounds
+    for every gap 0 < s < 4(B − b). The affine bound has the smallest possible
+    constant term and, with that term fixed, the smallest possible linear
+    coefficient. We prove that the two points of
     every minimizing triple are antipodal and characterize the functions up
     to orthogonal motion and addition of a constant. A sequence of finite
     convex programs computes the minimum in the limit, with explicit
