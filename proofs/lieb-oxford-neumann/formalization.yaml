@@ -104,10 +104,12 @@ fidelity:
     stubs in Challenge are excluded from the Solution count.
 
 review:
-  status: "self-assessed"
+  status: "agent-reviewed"
   notes: >-
-    No independent human specialist review has been recorded. The author
-    reported no personal verification and understanding at the time of deposit.
+    Claude and Gemini reviewed manuscript drafts. Codex checked the Lean
+    formalization, which passed mechanical verification. Mohan Kolli has
+    not personally reviewed the mathematical argument. No independent
+    human specialist review has been recorded.
 
 alignment:
   namespace: "Neumann"
