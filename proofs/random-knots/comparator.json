@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RandomPetal.petal_limit_law",
+    "RandomPetal.petal_moment_polynomial",
+    "RandomPetal.casson_facts",
+    "RandomPetal.casson_limit_law",
+    "RandomPetal.mean_casson",
+    "RandomPetal.casson_trefoil"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
