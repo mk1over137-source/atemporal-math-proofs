@@ -10,6 +10,7 @@ Each paper has its own Lean project, pinned dependencies and Palomar comparison.
 | [Antipodal placement minimizes the Dirichlet energy of two plates in a ball](https://hexagonmath.org/2612.05601v1) | [two-plates](proofs/two-plates/) | [7](proofs/two-plates/Challenge.lean) | [Solution](proofs/two-plates/Solution.lean) |
 | [A Lean proof of Yong Li’s Lieb–Oxford bound and a numerical refinement](https://hexagonmath.org/2612.05146v1) | [lieb-oxford-li](proofs/lieb-oxford-li/) | [3](proofs/lieb-oxford-li/Challenge.lean) | [Solution](proofs/lieb-oxford-li/Solution.lean) |
 | [Sharp Dirichlet energy bounds for two-point oscillations of Lipschitz functions on nested balls](https://hexagonmath.org/2612.05614v1) | [lieb-oxford-neumann](proofs/lieb-oxford-neumann/) | [18](proofs/lieb-oxford-neumann/Challenge.lean) | [Solution](proofs/lieb-oxford-neumann/Solution.lean) |
+| [Linking number, signature and writhe of random two-component two-bridge links](https://hexagonmath.org/2612.08000v1) | [writhe](proofs/writhe/) | [21](proofs/writhe/Challenge.lean) | [Solution](proofs/writhe/Solution.lean) |
 
 ## Check a proof
 

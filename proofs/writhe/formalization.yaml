@@ -1,0 +1,279 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "Linking number, signature and writhe of random two-component two-bridge links"
+  description: >-
+    Choose a two-component two-bridge link with c crossings uniformly at
+    random, and then a relative orientation of its components. Let M be the
+    sum of the signs of the self-crossings in a reduced alternating diagram,
+    ξ the signature averaged over the two orientations and λ the linking
+    number. The main theorem is a joint local limit theorem for (M, ξ, λ),
+    uniform over all integer values that satisfy two congruences. After
+    division by √c the numbers ξ, λ and M + ξ converge jointly to independent
+    centred normal variables with variances 1/3, 2/3 and 2/3. Local limits
+    for the signature, the linking number and the average signature follow.
+    The variances are computed with an exponentially small error. The last
+    part treats the writhe that Cerf and Stasiak predict for ideal links.
+    A link and its mirror image count separately unless they are isotopic.
+    Links are modelled by words in Conway's two twists, and the signature is
+    defined by Traczyk's formula for reduced alternating diagrams. The
+    identification with links in space rests on classical theorems that are
+    cited and not proved here. A compared theorem shows that the signature and
+    the linking number of the model are the sums of Shinohara and Tuler,
+    which use only the parameters (p, q) of the link.
+  authors: ["Mohan Kolli"]
+  responsible_maintainers: ["Mohan Kolli"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.GT", "math.PR", "math.CO"]
+  msc2020: ["57K10", "60F05", "05A16", "68V20"]
+
+sources:
+  - title: "Linking number, signature and writhe of random two-component two-bridge links"
+    authors: ["Mohan Kolli"]
+    id: "https://hexagonmath.org/2612.08000v1"
+    type: "paper"
+    relationship: "formalizes"
+    location: >-
+      Theorem 1, Corollary 2, the numbers of faces in Lemma 3 (not that
+      the diagram is reduced),
+      Proposition 4 in terms of the parameters (p, q), Lemma 5, Proposition 8
+      for links except that the means are zero, the average over orientations
+      in equation (7), and Theorem 10 except the exact variance for words
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+    note: >-
+      Hexagon preprint of 25 December 2026, without peer review. Its closing
+      section says which parts are proved in Lean and which only on paper.
+  - title: "Knoten mit zwei Brücken"
+    authors: ["H. Schubert"]
+    id: "Math. Z. 65 (1956), 133–170"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      The classification of two-bridge links. Its arithmetic condition is the
+      definition `Schubert`. The theorem itself is not proved here.
+  - title: "A combinatorial formula for the signature of alternating diagrams"
+    authors: ["P. Traczyk"]
+    id: "Fund. Math. 184 (2004), 311–316"
+    type: "paper"
+    relationship: "background"
+    note: "The formula is the definition of `signature`. It is not derived from a Seifert matrix here."
+  - title: "State models and the Jones polynomial"
+    authors: ["L. H. Kauffman"]
+    id: "Topology 26 (1987), 395–407"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      A reduced alternating diagram has the least number of crossings, which
+      was also proved by Murasugi and by Thistlethwaite.
+  - title: "The classification of alternating links"
+    authors: ["W. Menasco", "M. Thistlethwaite"]
+    id: "Ann. of Math. (2) 138 (1993), 113–171"
+    type: "paper"
+    relationship: "background"
+    note: "By the flype theorem M does not depend on the reduced alternating diagram."
+  - title: "A central limit theorem for the signatures of 2-bridge knots"
+    authors: ["C. Baker", "M. Cohen", "H. Dam", "R. Felber", "N. Madras", "R. Saha", "D. Thackrah"]
+    id: "arXiv:2604.21107"
+    type: "paper"
+    relationship: "background"
+    note: "The earlier result for knots with one component."
+  - title: "A topological invariant to predict the three-dimensional writhe of ideal configurations of knots and links"
+    authors: ["C. Cerf", "A. Stasiak"]
+    id: "doi:10.1073/pnas.97.8.3795"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      The prediction behind the definition `predicted`. The checkerboard form
+      used here is attributed there to D. Thurston.
+
+  - title: "On the classification of rational knots"
+    authors: ["L. H. Kauffman", "S. Lambropoulou"]
+    id: "arXiv:math/0212011"
+    type: "paper"
+    relationship: "background"
+    note: "The closure of a word in Conway's twists is the link S(p, q). This is not proved here."
+  - title: "On the signature of a link with two bridges"
+    authors: ["Y. Shinohara"]
+    id: "Kwansei Gakuin Univ. Annual Stud. 25 (1976), 111–119"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      The sum `shinohara` for the signature in terms of (p, q). The text of
+      1976 was not available to us. The formula and its attribution to
+      Theorem 2 were taken from K. Qazaqzeh, I. Al-Darabsah and A. Quraan,
+      The signature of rational links, New York J. Math. 20 (2014), 183–194,
+      Example 5.2 and Remark 5.3.
+  - title: "On the linking number of a 2-bridge link"
+    authors: ["R. Tuler"]
+    id: "Bull. London Math. Soc. 13 (1981), 540–544"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      The sum `tuler` for the linking number in terms of (p, q). Another
+      proof is in H. Kim, S. No and H. Yoo, arXiv:2403.11512.
+  - title: "On the signature of links"
+    authors: ["K. Murasugi"]
+    id: "Topology 9 (1970), 283–298"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      The average signature ξ = σ + λ does not depend on the relative
+      orientation.
+  - title: "Generating functions, Fibonacci numbers and rational knots"
+    authors: ["A. Stoimenow"]
+    id: "arXiv:math/0210174"
+    type: "paper"
+    relationship: "background"
+    note: "Earlier counts of two-bridge knots by genus and signature."
+  - title: "Generalized formulas for the Jones polynomial of a rational link"
+    authors: ["Y. Diao", "G. Hetyei"]
+    id: "arXiv:2603.21049"
+    type: "paper"
+    relationship: "background"
+    note: "Finite automata for the crossing signs and the number of components."
+  - title: "The average genus of oriented rational links with a given crossing number"
+    authors: ["D. Ray", "Y. Diao"]
+    id: "arXiv:2204.12538"
+    type: "paper"
+    relationship: "background"
+    note: "An earlier count of oriented two-bridge links, by genus."
+  - title: "Topological Iwasawa invariants and arithmetic statistics"
+    authors: ["C. Dion", "A. Ray"]
+    id: "arXiv:2203.11422"
+    type: "paper"
+    relationship: "background"
+    location: "Theorem 5.4"
+    note: "Divisibility of the linking number of two-bridge links ordered by a height."
+  - title: "A variant to the Cerf-Stasiak formula (Thurston variant)"
+    authors: ["H. Reddmann"]
+    id: "https://mathoverflow.net/questions/509245/a-variant-to-the-cerf-stasiak-formula-thurston-variant"
+    type: "web discussion"
+    relationship: "background"
+    note: "The question that led to the results on the predicted writhe."
+
+related_formalizations:
+  - id: "doi:10.5281/zenodo.25642616"
+    relationship: "adapts"
+    note: >-
+      The same author's release for Lean 4.33.1. This version ports its 17
+      modules to Lean 4.37.1. It adds one module that defines the means over
+      links without quotient types, one that proves that they agree with the
+      earlier means, and one that proves the classical sums.
+  - id: "https://github.com/lefttosolve2/open-math-agents/pull/327288"
+    relationship: "other"
+    note: >-
+      An earlier Lean model of the crossings and smoothing counts by the same
+      author, with a proof of the identity for the predicted writhe of a single
+      word and of its orientation correction. It has no links up to isotopy
+      and no limit theorem. No code was taken from it.
+
+status:
+  scope: >-
+    Twenty-one compared theorems. Ten describe the model: every
+    coprime pair (p, q) with 0 < q < p comes from exactly one word, the number of components, Schubert's condition for words,
+    the independence of the invariants from the word, the exactness of the
+    divisions by two, the relation between signature, average signature and
+    linking number, the classical sums for signature and linking number, the
+    numbers of crossings and of smoothing circles, the average signature in
+    terms of the letters, and total mass one. The others are the joint local
+    limit theorem, its support, convergence in law, three local limit
+    theorems for single invariants, the variances and the results on the
+    predicted writhe.
+    Links in space, isotopy, diagrams in the plane and Seifert matrices
+    are not defined.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Anthropic Claude"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Derived the passage to links and the results on linking number and
+        signature, wrote the paper in its present form and the Lean proofs,
+        ported them to Lean 4.37.1 and wrote the statements in Challenge.lean.
+      prompting_notes: "Mohan Kolli directed the work."
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      tool_setup: >-
+        Wrote a first version of the paper, which proved the results on the
+        predicted writhe for words. Contributed to the check programs and the
+        verification scripts and reviewed drafts.
+  notes: >-
+    The Hexagon filing reported no part personally checked and understood by
+    the author at the time of submission.
+
+fidelity:
+  divergences: >-
+    Two definitions stand in for notions of topology: `signature` is Traczyk's
+    formula for reduced alternating diagrams and not the signature of a
+    Seifert matrix, and `Schubert` is the arithmetic condition of Schubert's
+    theorem and not isotopy in space. The theorems that justify both are cited
+    and not proved here. `classical_sums` proves for every word with two
+    components that signature and linking number are the sums of Shinohara and
+    Tuler, which use only (p, q).
+    A link is the finite set of the words of length c - 2 whose parameters
+    (p, q) satisfy Schubert's condition with those of a given word. By
+    `same_link_iff` this set has one or two elements, and by
+    `same_invariants` its words have the same invariants. The mean over links
+    also averages over the words of a link, which changes nothing.
+    The signs, the number of components and the smoothings follow the drawing
+    of the diagram through the four ends of a disc. These rules were read
+    from the drawing by hand. That the diagrams are reduced and alternating
+    is proved only in the paper.
+    The mean over the empty set of links with three crossings is 0 by
+    convention, and the theorems on means are for large c or for c at least 4,
+    except `joint_support`, which is true for it.
+    The proof replaces the analysis of the poles of a generating function by
+    a contraction estimate for a chain with six states.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    AI systems reviewed the paper and the statements. No human specialist has
+    read them, and no peer review is claimed. A search of the web and arXiv
+    on 21 to 25 December 2026 found no earlier joint local limit theorem for
+    these links. MathSciNet and zbMATH were not searched. This does not
+    establish novelty. A local limit theorem for a finite Markov chain is
+    classical. We know of no earlier source for the reduction of the links to
+    this chain or for the constants. Diao and Hetyei (arXiv:2603.21049)
+    already used finite automata for the crossing signs and the number of
+    components of rational links. Oriented rational links were counted by
+    Diao, Finney and Ray (arXiv:2007.02819). We found no limit law in these
+    papers. A master's thesis of 2026 by Higgins (University of Minnesota
+    Duluth) could not be opened.
+
+alignment:
+  namespace: "TwoBridge"
+  statements:
+    - {source: "Proposition 4, existence and uniqueness of the word", lean: "TwoBridge.word_of_link", module: "Solution", status: "proved"}
+    - {source: "Not stated in the paper, classical criterion for two components", lean: "TwoBridge.two_components_iff", module: "Solution", status: "proved"}
+    - {source: "Proposition 4, equal and reversed words", lean: "TwoBridge.same_link_iff", module: "Solution", status: "proved"}
+    - {source: "Section 2, invariants of a word and its reverse", lean: "TwoBridge.same_invariants", module: "Solution", status: "proved"}
+    - {source: "Section 1, parity and change of orientation", lean: "TwoBridge.halves_exact", module: "Solution", status: "proved"}
+    - {source: "Section 1, ξ = σ + λ", lean: "TwoBridge.signature_eq", module: "Solution", status: "proved"}
+    - {source: "Section 7, the sums of Shinohara and Tuler, checked there by computer up to length 12", lean: "TwoBridge.classical_sums", module: "Solution", status: "proved"}
+    - {source: "Lemma 3, numbers of faces, not that the diagram is reduced", lean: "TwoBridge.state_circles", module: "Solution", status: "proved"}
+    - {source: "Lemma 5", lean: "TwoBridge.average_letters", module: "Solution", status: "proved"}
+    - {source: "Section 1, there are links for every c at least 4", lean: "TwoBridge.mass_one", module: "Solution", status: "proved"}
+    - {source: "Theorem 1, local limit", lean: "TwoBridge.joint_local_limit", module: "Solution", status: "proved"}
+    - {source: "Theorem 1, congruences", lean: "TwoBridge.joint_support", module: "Solution", status: "proved"}
+    - {source: "Theorem 1, convergence in law", lean: "TwoBridge.joint_convergence", module: "Solution", status: "proved"}
+    - {source: "Corollary 2, signature", lean: "TwoBridge.signature_local_limit", module: "Solution", status: "proved"}
+    - {source: "Corollary 2, linking number", lean: "TwoBridge.linking_local_limit", module: "Solution", status: "proved"}
+    - {source: "Corollary 2, average signature", lean: "TwoBridge.average_local_limit", module: "Solution", status: "proved"}
+    - {source: "Proposition 8, variances", lean: "TwoBridge.variances", module: "Solution", status: "proved"}
+    - {source: "Equation (7), average over orientations", lean: "TwoBridge.predicted_average", module: "Solution", status: "proved"}
+    - {source: "Theorem 10, variance for links", lean: "TwoBridge.predicted_variance", module: "Solution", status: "proved"}
+    - {source: "Theorem 10, local limit", lean: "TwoBridge.predicted_local_limit", module: "Solution", status: "proved"}
+    - {source: "Theorem 10, probability of zero", lean: "TwoBridge.predicted_zero", module: "Solution", status: "proved"}
+
+acknowledgements: >-
+  The proofs use Lean 4 and Mathlib. The question about the predicted writhe
+  was asked by H. Reddmann on MathOverflow.
