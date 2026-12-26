@@ -1,0 +1,202 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "Random Hamiltonian cycles of complete graphs in space"
+  description: >-
+    Join n points of space pairwise by straight segments such that segments
+    without a common end are disjoint and no point lies on a segment between
+    two others. A uniformly random closed polygon through all points is then
+    a random knot. Given two cited facts from knot theory, this project proves
+    that every knot type has probability at most C / n^2, and that at least
+    n^2 / C knot types occur, for every such embedding of the complete graph
+    and with an absolute constant C. The proof bounds the second coefficient
+    of the Conway polynomial, also called the Casson invariant: each value has
+    probability at most C / n^2, and some value has probability at least
+    c / n^2. The two facts are that this coefficient does not change under
+    ambient isotopy, and that the theorem of Polyak and Viro gives it as a
+    signed count of pairs of crossings. They are stated as one hypothesis and
+    not proved. Without this hypothesis the project proves the same bounds for
+    the signed count itself, for a random order of any points in generic
+    position. It also proves that for every such embedding there is an ambient
+    isotopy that takes it to a generic position and all its segments to
+    segments. Weaker bounds have explicit constants. Two more theorems need no
+    hypothesis from knot theory. The linking numbers modulo two of the
+    triangles in any complete graph with polygonal edges, where edges without
+    a common end are disjoint, have rank at least (n - 8) / 12. The mean
+    linking number of two triangles with one fixed side each and independent
+    random third corners, as a function of the two sides, is the kernel of an
+    operator of infinite rank whenever the law of the corners gives mass zero
+    to every plane.
+  authors: ["Mohan Kolli"]
+  responsible_maintainers: ["Mohan Kolli"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.GT", "math.PR", "math.CO"]
+  msc2020: ["57K10", "57M15", "60C05", "68V20"]
+
+sources:
+  - title: "Local limits for the Casson invariant and knotting in spatial complete graphs"
+    authors: ["Mohan Kolli"]
+    id: "https://hexagonmath.org/2612.08551v1"
+    type: "paper"
+    relationship: "formalizes"
+    location: >-
+      Theorem 1 for straight embeddings of the complete graph, given the
+      isotopy invariance of the Casson invariant and the formula of Polyak and
+      Viro, Theorem 25 for polygonal edges, and Corollary 26
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+    note: >-
+      Hexagon preprint of 26 December 2026, without peer review. The upper
+      bound for all tame embeddings, the smaller bound for knot types, the
+      local limit theorems, the petal and grid models and the sharper explicit
+      bounds are proved only in the paper.
+  - title: "Gauss diagram formulas for Vassiliev invariants"
+    authors: ["M. Polyak", "O. Viro"]
+    id: "https://www.math.stonybrook.edu/~oleg/math/papers/1994-Polyak-Viro.pdf"
+    type: "paper"
+    relationship: "background"
+    location: "Internat. Math. Res. Notices 1994, no. 11, 445-453"
+    note: >-
+      States the formula of the hypothesis `PolyakViro`, without proof.
+  - title: "On the Casson knot invariant"
+    authors: ["M. Polyak", "O. Viro"]
+    id: "arXiv:math/9903158"
+    type: "paper"
+    relationship: "background"
+    location: "Theorem 1.A; J. Knot Theory Ramifications 10 (2001), 711-738"
+    note: >-
+      Proves the formula and identifies the invariant with the second
+      coefficient of the Conway polynomial.
+  - title: "Knots and links in spatial graphs"
+    authors: ["J. H. Conway", "C. McA. Gordon"]
+    id: "https://doi.org/10.1002/jgt.3190070410"
+    type: "paper"
+    relationship: "background"
+    location: "J. Graph Theory 7 (1983), 445-453"
+    note: >-
+      The sum of the linking numbers of the ten pairs of triangles on six
+      points is odd. The project proves this for polygonal edges and uses it
+      for the rank bound.
+  - title: "Realization of knots and links in a spatial graph"
+    authors: ["K. Taniyama", "A. Yasuhara"]
+    id: "https://doi.org/10.1016/S0166-8641(99)00228-X"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      The alternating sum of the Casson invariant over the sixteen choices of
+      four exchanges is, up to sign, a product of two linking numbers.
+  - title: "Generalizations of the Conway-Gordon theorems and intrinsic knotting on complete graphs"
+    authors: ["H. Morishita", "R. Nikkuni"]
+    id: "arXiv:1807.02805"
+    type: "paper"
+    relationship: "background"
+    location: "Theorem 1.6 and Corollary 1.7"
+    note: "The sum of the Casson invariant over the Hamiltonian cycles of a straight embedding."
+  - title: "Improved lower bound for the number of knotted Hamiltonian cycles in spatial embeddings of complete graphs"
+    authors: ["Y. Hirano"]
+    id: "https://doi.org/10.1142/S0218216510007991"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      At least 3 (n-1)! / 7! Hamiltonian cycles are knotted for n at least 9,
+      in every embedding. This is 1/840 of all of them.
+  - title: "The distribution of knots in the Petaluma model"
+    authors: ["C. Even-Zohar", "J. Hass", "N. Linial", "T. Nowik"]
+    id: "arXiv:1706.06571"
+    type: "paper"
+    relationship: "background"
+    location: "Theorem 5, and item 1 of the questions at the end of Section 3"
+    note: >-
+      Bounds the probability of a value of the Casson invariant by
+      8 n^(-1/10) for random petal diagrams with 2n+1 petals and says that a
+      bound O(n^(-2)) is desirable.
+
+related_formalizations:
+  - id: "doi:10.5281/zenodo.25661223"
+    relationship: "adapts"
+    note: >-
+      The same author's archive for the paper. This version uses the Lean
+      module system, states the results with new definitions that need no
+      other file, and keeps nine statements apart from their proofs.
+
+status:
+  scope: >-
+    Nine compared theorems. Six have no hypothesis that stands for an unproved
+    fact: the isotopy to a generic position, the bounds for the signed count of
+    pairs of crossings in every generic position, with absolute and with
+    explicit constants, the values of this count on two polygons, the rank of
+    the linking numbers modulo two, and the infinite rank for random triangles.
+    The three theorems on the Casson invariant and on knot types assume the
+    invariance of the Casson invariant and the formula of Polyak and Viro.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      tool_setup: >-
+        Developed most of the arguments and wrote most of the Lean files.
+      prompting_notes: "Mohan Kolli directed the work."
+    - method: "agent"
+      models: ["Anthropic Claude"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Wrote the statements in Challenge.lean and the files that connect them
+        with the older ones (TourBridge, TourRegular, TourCasson,
+        TourExamples, TourLinking, TourKernel), and changed the code to the
+        Lean module system.
+      prompting_notes: "Mohan Kolli directed the work."
+
+fidelity:
+  divergences: >-
+    The paper bounds the Casson invariant of Hamiltonian cycles in every tame
+    embedding. The compared theorems treat straight embeddings. The invariant
+    is not defined: the theorems hold for every integer function on the
+    subsets of space with the two properties in `PolyakViro`, which the
+    classical invariant has. A uniformly random Hamiltonian cycle is given by
+    a uniformly random order of the points. Each directed cycle comes from n
+    orders. In a generic position three sides of a polygon may cross in one
+    point of the projection. The signed count can then differ from the
+    invariant, and its bounds are proved there too. Knot types are classes
+    under ambient isotopy of three-space, so a knot and its mirror image may
+    count as two types. Theorem 25 of the paper is stated for tame embeddings
+    and is proved here for polygonal edges. Linking numbers are defined by the
+    classical count of overcrossings in a projection, and it is not proved
+    that they do not depend on the projection. The theorem on their rank
+    holds in every projection with the property `RegularView`, which is
+    stricter for corners than the usual notion of a regular projection and
+    allows triple points. In the infinite rank theorem the mean is taken over
+    all pairs of third corners, and the count is used also on the null set
+    where the triangles meet or the projection is not regular.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    AI systems reviewed the statements. No human specialist has read them,
+    and no peer review is claimed. A search of the web and arXiv up to
+    26 December 2026 found, for Hamiltonian cycles of embedded complete
+    graphs, no earlier bound of the order n^(-2) and no earlier lower bound
+    for the rank of the linking numbers of triangles. This does not establish
+    novelty.
+
+alignment:
+  namespace: "KnottedTours"
+  statements:
+    - {source: "One generic position for all Hamiltonian cycles of a straight embedding, a step in the proof of Theorem 1", lean: "KnottedTours.regular_position", module: "Solution", status: "proved"}
+    - {source: "Theorem 1 for straight edges, for the signed count of Polyak and Viro", lean: "KnottedTours.gauss_bounds", module: "Solution", status: "proved"}
+    - {source: "The fraction 1/840 for n at least 16 and a weaker form of the explicit bounds, for the signed count", lean: "KnottedTours.gauss_explicit", module: "Solution", status: "proved"}
+    - {source: "Theorem 1 for straight edges, with two known facts on the Casson invariant as a hypothesis", lean: "KnottedTours.casson_bounds", module: "Solution", status: "proved"}
+    - {source: "Knot types in straight embeddings, a consequence of Theorem 1, with the same hypothesis", lean: "KnottedTours.knot_types", module: "Solution", status: "proved"}
+    - {source: "The fraction 1/840 for n at least 16 and a weaker form of the explicit bounds, for knot types in straight embeddings, with the same hypothesis", lean: "KnottedTours.knot_explicit", module: "Solution", status: "proved"}
+    - {source: "Values of the signed count on a trefoil and a figure-eight knot", lean: "KnottedTours.examples", module: "Solution", status: "proved"}
+    - {source: "Theorem 25 for polygonal edges", lean: "KnottedTours.linking_rank", module: "Solution", status: "proved"}
+    - {source: "Corollary 26", lean: "KnottedTours.linking_infinite_rank", module: "Solution", status: "proved"}
+
+acknowledgements: >-
+  The proofs use Lean 4 and Mathlib. The formula for the Casson invariant is
+  due to Polyak and Viro.
