@@ -1,6 +1,6 @@
-# Atemporal Math proofs
+# Atemporal Research proofs
 
-[Mohan Kolli](https://orcid.org/0009-0008-0270-2045) · [Atemporal Math](https://github.com/mk1over137-source/atemporal-math) · [Verification workflow](.github/workflows/palomar.yml)
+[Mohan Kolli](https://orcid.org/0009-0008-0270-2045) · [Atemporal Research](https://atemporalresearch.org) · [Main repository](https://github.com/mk1over137-source/atemporal-math) · [Verification workflow](.github/workflows/palomar.yml)
 
 Each paper has its own Lean project, pinned dependencies and Palomar comparison. Each project README and formalization.yaml explain the scope, limitations, contributors and use of AI.
 
@@ -13,6 +13,7 @@ Each paper has its own Lean project, pinned dependencies and Palomar comparison.
 | [Linking number, signature and writhe of random two-component two-bridge links](https://hexagonmath.org/2612.08000v1) | [writhe](proofs/writhe/) | [21](proofs/writhe/Challenge.lean) | [Solution](proofs/writhe/Solution.lean) |
 | [Limit laws for finite type invariants of random knots](https://hexagonmath.org/2612.08006v1), the petal model, conditional on three stated properties and unconditional for the Casson invariant | [random-knots](proofs/random-knots/) | [6](proofs/random-knots/Challenge.lean) | [Solution](proofs/random-knots/Solution.lean) |
 | [The number of cancellable petal permutations](https://hexagonmath.org/2612.08439v1) | [petal-count](proofs/petal-count/) | [11](proofs/petal-count/Challenge.lean) | [Solution](proofs/petal-count/Solution.lean) |
+| [The sharp constant for reducing quantum state discrimination to pairs](https://hexagonmath.org/2612.08558v1) | [pairwise-errors](proofs/pairwise-errors/) | [11](proofs/pairwise-errors/Challenge.lean) | [Solution](proofs/pairwise-errors/Solution.lean) |
 
 ## Check a proof
 

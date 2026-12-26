@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PairErrors.best_constant",
+    "PairErrors.universal_bound",
+    "PairErrors.simplex_attains",
+    "PairErrors.error_bounds",
+    "PairErrors.smallest_error",
+    "PairErrors.largest_error",
+    "PairErrors.three_states",
+    "PairErrors.best_constant_tests",
+    "PairErrors.pretty_good_bound",
+    "PairErrors.pairError_formula",
+    "PairErrors.optError_attained"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
