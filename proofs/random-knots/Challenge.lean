@@ -57,7 +57,7 @@ noncomputable def ofHeights {N : ℕ} (h : Fin N → ℝ) : Choice N := fun p �
 /-- If the strands `i` and `i + 1` are removed from `N + 2` strands, then `skip i j` is the former
 number of the strand that now has the number `j`. -/
 def skip {N : ℕ} (i : ℕ) (j : Fin N) : Fin (N + 2) :=
-  if j.1 < i then ⟨j, by omega⟩ else ⟨j + 2, by omega⟩
+  if j.1 < i then ⟨j, Nat.lt_add_right 2 j.2⟩ else ⟨j + 2, Nat.add_lt_add_right j.2 2⟩
 
 /-- Three properties of a family of functions of the crossing choices of star diagrams. This is not the
 definition of a finite type invariant. If `v` is a knot invariant of finite type and order at most
@@ -78,8 +78,8 @@ structure FiniteTypeFacts (m : ℕ) (V : ∀ n, Choice (2 * n + 1) → ℝ) : Pr
   /-- Two consecutive strands of neighbouring heights can be removed from a petal diagram
   (arXiv:1812.08930, Corollary 5). -/
   remove (n : ℕ) (h : Fin (2 * n + 3) → ℝ) (hh : h.Injective) (i : ℕ) (hi : i + 1 < 2 * n + 3)
-    (between : ∀ j, ¬(h ⟨i, by omega⟩ < h j ∧ h j < h ⟨i + 1, hi⟩) ∧
-      ¬(h ⟨i + 1, hi⟩ < h j ∧ h j < h ⟨i, by omega⟩)) :
+    (between : ∀ j, ¬(h ⟨i, Nat.lt_of_succ_lt hi⟩ < h j ∧ h j < h ⟨i + 1, hi⟩) ∧
+      ¬(h ⟨i + 1, hi⟩ < h j ∧ h j < h ⟨i, Nat.lt_of_succ_lt hi⟩)) :
     V (n + 1) (ofHeights h) = V n (ofHeights (h ∘ skip i))
 
 /-- The strands `p < q` cross in the star diagram with `N` strands unless they are cyclic neighbours.
