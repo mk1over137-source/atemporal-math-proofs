@@ -12,6 +12,7 @@ Each paper has its own Lean project, pinned dependencies and Palomar comparison.
 | [Sharp Dirichlet energy bounds for two-point oscillations of Lipschitz functions on nested balls](https://hexagonmath.org/2612.05614v1) | [lieb-oxford-neumann](proofs/lieb-oxford-neumann/) | [18](proofs/lieb-oxford-neumann/Challenge.lean) | [Solution](proofs/lieb-oxford-neumann/Solution.lean) |
 | [Linking number, signature and writhe of random two-component two-bridge links](https://hexagonmath.org/2612.08000v1) | [writhe](proofs/writhe/) | [21](proofs/writhe/Challenge.lean) | [Solution](proofs/writhe/Solution.lean) |
 | [Limit laws for finite type invariants of random knots](https://hexagonmath.org/2612.08006v1), the petal model, conditional on three stated properties and unconditional for the Casson invariant | [random-knots](proofs/random-knots/) | [6](proofs/random-knots/Challenge.lean) | [Solution](proofs/random-knots/Solution.lean) |
+| [The number of cancellable petal permutations](https://hexagonmath.org/2612.08439v1) | [petal-count](proofs/petal-count/) | [11](proofs/petal-count/Challenge.lean) | [Solution](proofs/petal-count/Solution.lean) |
 
 ## Check a proof
 

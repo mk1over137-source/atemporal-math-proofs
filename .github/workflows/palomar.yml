@@ -74,3 +74,14 @@ jobs:
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"project_path":"proofs/random-knots","comparator_config_path":"proofs/random-knots/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+
+  petal-count:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@da3848c7ad9afbcc0b500209447885d2578bd38a
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: da3848c7ad9afbcc0b500209447885d2578bd38a
+      request_id: petalcount01
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"proofs/petal-count","comparator_config_path":"proofs/petal-count/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
