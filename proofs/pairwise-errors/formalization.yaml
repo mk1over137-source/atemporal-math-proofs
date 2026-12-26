@@ -1,0 +1,186 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "The sharp constant for reducing quantum state discrimination to pairs"
+  description: >-
+    One of N known quantum states is given with known prior probabilities.
+    Let E be the least probability of error in identifying it, and p the sum
+    over all pairs of states of the least error in telling the two states
+    apart, each weighted with its prior probability. Lee and Lami proved E <= 4 p in 2026 and asked for the best
+    constant for each fixed N. This project proves that it is
+    (1 + sqrt(1 - 2/N))^2 for every N >= 2, for all mixed states in finite
+    dimension and all priors. It also determines the smallest E for every p,
+    the largest E for small and for large p, all possible pairs (p, E) for
+    three states, the best constant in an equivalent statement about tests,
+    and proves the bound u/(1+u), u = 4p(1 - p/(N-1)), for the pretty good
+    measurement.
+  authors: ["Mohan Kolli"]
+  responsible_maintainers: ["Mohan Kolli"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["quant-ph", "cs.IT", "math.FA"]
+  msc2020: ["81P18", "81P45", "15A45", "68V20"]
+
+sources:
+  - title: "The sharp constant for reducing quantum state discrimination to pairs"
+    authors: ["Mohan Kolli"]
+    id: "https://hexagonmath.org/2612.08558v1"
+    type: "paper"
+    relationship: "formalizes"
+    location: >-
+      Theorem 1, Theorem 2, Corollaries 3 and 4, Theorem 5 for the pretty good
+      measurement, and the lower bound (2)
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+    note: >-
+      Preprint without peer review. The full characterization of equality, the fact that the
+      constant is too small for the pretty good measurement if N >= 3, and the
+      supremum over all N are proved only in the paper.
+  - title: "Sharp pairwise reduction for quantum hypothesis testing"
+    authors: ["K.-Y. Lee", "L. Lami"]
+    id: "arXiv:2609.28440"
+    type: "paper"
+    relationship: "background"
+    location: "Page 3"
+    note: >-
+      The source of the question. Proves the constant 4 for all N and gives
+      the regular simplex as an example for the lower bound.
+  - title: "Upper bounds on the error probabilities and asymptotic error exponents in quantum multiple state discrimination"
+    authors: ["K. M. R. Audenaert", "M. Mosonyi"]
+    id: "arXiv:1401.7658"
+    type: "paper"
+    relationship: "background"
+    location: "Conjecture 2.3"
+    note: "The conjecture that a constant depending only on N exists."
+  - title: "Multiple quantum hypothesis testing: one-shot pairwise bounds and sharp asymptotics"
+    authors: ["H.-C. Cheng", "P.-C. Liu"]
+    id: "arXiv:2606.06246"
+    type: "paper"
+    relationship: "background"
+    note: "Proves the constant 8."
+  - title: "General lower and upper bounds under minimum-error quantum state discrimination"
+    authors: ["E. R. Loubenets"]
+    id: "arXiv:2105.06076"
+    type: "paper"
+    relationship: "background"
+    location: "Theorems 2 and 3"
+    note: >-
+      The lower bound 2p/N and the bound by the best test of a random pair.
+  - title: "Minimum-error discrimination of quantum states: bounds and comparisons"
+    authors: ["D. Qiu", "L. Li"]
+    id: "arXiv:0812.2378"
+    type: "paper"
+    relationship: "background"
+    location: "Theorem 7"
+    note: "Implies the lower bound 2p/N."
+  - title: "Classical, quantum, and general probabilistic state-discrimination profiles"
+    authors: ["M. Weiner"]
+    id: "arXiv:2609.17920"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      The inequality for three equally likely states with least error at least
+      1/3, and a conjecture for three states.
+  - title: "Epistemic incompleteness of quantum theory"
+    authors: ["A. Chaturvedi", "M. Pawłowski", "D. Saha"]
+    id: "arXiv:2110.13124"
+    type: "paper"
+    relationship: "background"
+    note: "The constant for three equally likely states, numerically."
+  - title: "Exact quantum bound for three-state discrimination profiles via a universal quartic polynomial POVM"
+    authors: ["S. Chen"]
+    id: "doi:10.5281/zenodo.24587266"
+    type: "other"
+    relationship: "background"
+    note: >-
+      Implies the inequality for three states if the least error is at least
+      1/3. Fan (doi:10.5281/zenodo.24655465) has another proof for all priors.
+      For equal priors Weiner proved this case, Wang
+      (doi:10.5281/zenodo.23658848) proved the stronger statement that Chen
+      extends, and Newton (doi:10.5281/zenodo.25167158) a sharper form. The
+      proof for three and four states here generalizes Newton's proof.
+  - title: "From quantum decoding to sharp subset bounds: a use case for extracted mathematical instruments"
+    authors: ["Y. Xie"]
+    id: "doi:10.5281/zenodo.23441704"
+    type: "other"
+    relationship: "background"
+    note: "The constant for equally likely pure states."
+
+related_formalizations:
+  - id: "10.5281/zenodo.25661201"
+    relationship: "adapts"
+    note: >-
+      The same author's archive for the paper. This version uses the Lean
+      module system and keeps eleven statements apart from their proofs.
+  - id: "https://prove2.me/theorems/3459eaf4-295f-58ca-a77b-f06b50f6a138"
+    relationship: "independent"
+    note: >-
+      Iris Ye's Lean version of the theorem of Lee and Lami with the constant
+      4 (8 December 2026). It does not contain the constant for fixed N.
+
+status:
+  scope: >-
+    Eleven compared theorems without hypotheses that stand for unproved facts.
+    They are the best constant for every N, the inequality for real and
+    complex matrices and every total trace, a family with equality, a lower
+    and an upper bound for every sum of the pair errors, the smallest least
+    error for every sum and the largest one in two ranges of the sum, the
+    region for three states, the statement about tests, the bound for the
+    pretty good measurement, the formula of Holevo and Helstrom, and the fact
+    that the least error of a measurement is attained.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Anthropic Claude"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Chose the question, developed the proofs, found the certificates with semidefinite
+        programs, wrote the Lean files, changed the code to the Lean module
+        system and wrote the statements in Challenge.lean.
+      prompting_notes: "Mohan Kolli directed the work."
+
+fidelity:
+  divergences: >-
+    The weighted states are matrices A_i, the density matrices multiplied by
+    their probabilities. The paper writes the least errors as minima, Lean
+    defines them as infima and proves that they are attained. The error
+    probabilities are defined with the real part of the trace. The paper
+    states Theorem 2 for the least error as a function of the family. Lean
+    has the set of all pairs (p, E) for all finite dimensions. For N >= 4 and p
+    strictly between the two ranges of largest_error the upper bound is not
+    attained, by Theorem 5 and Proposition 6 of the paper, and the largest
+    error is not known in general. The compared statements do not contain this. Corollary 3 also says that the region
+    is the same for three equally likely states. Lean does not have this.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    AI systems reviewed the statements and the paper. No human specialist has
+    read them, and no peer review is claimed. Searches of the web, arXiv and
+    Zenodo on 25 and 26 December 2026 found no other proof of the constant
+    for general states. This does not establish novelty.
+
+alignment:
+  namespace: "PairErrors"
+  statements:
+    - {source: "Theorem 1", lean: "PairErrors.best_constant", module: "Solution", status: "proved"}
+    - {source: "Theorem 1, the inequality for every total trace", lean: "PairErrors.universal_bound", module: "Solution", status: "proved"}
+    - {source: "Theorem 1, equality for the regular simplex", lean: "PairErrors.simplex_attains", module: "Solution", status: "proved"}
+    - {source: "Lower bound (2), best possible for every p", lean: "PairErrors.smallest_error", module: "Solution", status: "proved"}
+    - {source: "Theorem 2, both bounds for every p", lean: "PairErrors.error_bounds", module: "Solution", status: "proved"}
+    - {source: "Theorem 2, largest values", lean: "PairErrors.largest_error", module: "Solution", status: "proved"}
+    - {source: "Corollary 3, without the last sentence on equally likely states", lean: "PairErrors.three_states", module: "Solution", status: "proved"}
+    - {source: "Corollary 4", lean: "PairErrors.best_constant_tests", module: "Solution", status: "proved"}
+    - {source: "Theorem 5, pretty good measurement", lean: "PairErrors.pretty_good_bound", module: "Solution", status: "proved"}
+    - {source: "Formula (1) of Holevo and Helstrom", lean: "PairErrors.pairError_formula", module: "Solution", status: "proved"}
+    - {source: "The least error of a measurement is attained", lean: "PairErrors.optError_attained", module: "Solution", status: "proved"}
+
+acknowledgements: >-
+  The proofs use Lean 4 and Mathlib. The question is due to Lee and Lami, and
+  before them to Audenaert and Mosonyi.
