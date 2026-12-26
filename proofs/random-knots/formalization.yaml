@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "A limit law for random petal diagrams from three properties of finite type invariants"
+  description: >-
+    A petal diagram with 2n+1 petals gives a knot for every permutation of
+    its strands. Even-Zohar, Hass, Linial and Nowik conjectured that
+    a knot invariant of finite type and order m, evaluated on a uniformly
+    random petal diagram and divided by n^m, converges in law. This project
+    proves the conclusion, together with convergence of all moments, for
+    every family of real functions of the crossing choices that satisfies
+    three properties of such invariants. The properties are hypotheses.
+    They are the vanishing of alternating sums over m+1 crossing changes,
+    the move of the top strand to the bottom, and the removal of two
+    consecutive strands with neighbouring heights. Knots, isotopy and finite
+    type invariants are not defined, and that every invariant of finite type
+    has the three properties is cited and not proved. For the Casson
+    invariant, defined by the formula of Polyak and Viro on star diagrams,
+    the three properties are proved, so its limit law has no hypothesis.
+    That this formula computes the Casson invariant of the knot is cited and
+    not proved.
+    Under the three properties every moment is a polynomial in n. The mean of
+    the Casson invariant is n(n-1)/24.
+  authors: ["Mohan Kolli"]
+  responsible_maintainers: ["Mohan Kolli"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.GT", "math.PR"]
+  msc2020: ["57K16", "60F05", "60B10", "68V20"]
+
+sources:
+  - title: "Limit laws for finite type invariants of random knots"
+    authors: ["Mohan Kolli"]
+    id: "https://hexagonmath.org/2612.08006v1"
+    type: "paper"
+    relationship: "formalizes"
+    location: "Theorem 1(a) for petal diagrams and one invariant, and Proposition 8 without the formula for the coefficients, both from three known facts as hypotheses"
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+    note: >-
+      Hexagon preprint of 25 December 2026, without peer review. The
+      formula for the limit, its density, joint convergence of several
+      invariants, the corollaries and all results on grid diagrams,
+      polygons, links and braids are proved only in the paper.
+  - title: "Invariants of random knots and links"
+    authors: ["C. Even-Zohar", "J. Hass", "N. Linial", "T. Nowik"]
+    id: "arXiv:1411.3308"
+    type: "paper"
+    relationship: "formalizes"
+    location: "The formula for the mean of the Casson invariant in Section 2"
+    note: >-
+      The petal model and the conjecture (Conjecture 5). Theorems 2 and 3
+      already show that the moments of the Casson invariant and of the
+      invariant v3 are polynomials in n. Lemma 8 and Proposition 10 give the
+      formula for the Casson invariant on star diagrams that is the
+      definition of `casson`. Section 2 has its mean n(n-1)/24, which
+      `mean_casson` proves in a different way. Conjecture 5 itself is
+      proved here only from three hypotheses, see the first source.
+  - title: "Gauss diagram formulas for Vassiliev invariants"
+    authors: ["M. Polyak", "O. Viro"]
+    id: "Internat. Math. Res. Notices 1994, no. 11, 445–453"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      The formula that is the definition of `casson`. That it computes the
+      Casson invariant of the knot is not proved here. A program in the
+      folder checks compares it with the second Conway coefficient on 1,820
+      star diagrams.
+  - title: "A Reidemeister type theorem for petal diagrams of knots"
+    authors: ["L. Colton", "C. Glover", "M. Hughes", "S. Sandberg"]
+    id: "arXiv:1812.08930"
+    type: "paper"
+    relationship: "background"
+    location: "Corollary 5"
+    note: "The source of the hypothesis `remove`."
+  - title: "Bounds on übercrossing and petal numbers for knots"
+    authors: ["C. Adams", "O. Capovilla-Searle", "J. Freeman", "D. Irvine", "S. Petti", "D. Vitek", "A. Weber", "S. Zhang"]
+    id: "arXiv:1311.0526"
+    type: "paper"
+    relationship: "background"
+    note: "The source of the hypothesis `rotate`, stated after Definition 2."
+  - title: "Knot polynomials and Vassiliev's invariants"
+    authors: ["J. S. Birman", "X.-S. Lin"]
+    id: "Invent. Math. 111 (1993), 225–270"
+    type: "paper"
+    relationship: "background"
+    note: "The definition of finite type by alternating sums, which gives the hypothesis `alternating`."
+
+related_formalizations:
+  - id: "doi:10.5281/zenodo.25642618"
+    relationship: "adapts"
+    note: >-
+      The same author's release for Lean 4.33.1. This version ports its 16
+      modules to Lean 4.37.1 and adds the modules on the Casson invariant.
+
+status:
+  scope: >-
+    Six compared theorems. Two are about any family V that satisfies the
+    structure `FiniteTypeFacts m V`. The first gives a limit law for V
+    divided by n^m on uniformly random petal diagrams and the convergence of
+    all moments. The second says that the mean of each power V^k is a
+    polynomial in n of degree at most k m. The three fields of the structure
+    are assumptions about V. The other four are about the Casson invariant
+    as given by the formula of Polyak and Viro: it satisfies the structure
+    with m = 2, its limit law holds without a hypothesis, its mean is
+    n(n-1)/24, and its value on a trefoil diagram is 1.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Anthropic Claude"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Developed the arguments, drafted the paper, wrote the Lean proofs and
+        the check programs, ported the code to Lean 4.37.1 and wrote the
+        statements in Challenge.lean.
+      prompting_notes: "Mohan Kolli directed the work."
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      tool_setup: >-
+        Contributed an argument to a part of the paper that is not formalized
+        here, and verification scripts.
+  notes: >-
+    The Hexagon filing reported no part personally checked and understood by
+    the author at the time of submission.
+
+fidelity:
+  divergences: >-
+    The source states the limit law for every invariant of finite type. The
+    Lean theorem `petal_limit_law` is conditional: it assumes three
+    properties, which are known for such invariants and are not derived here
+    from a definition of knots or of finite type. For the Casson invariant
+    they are proved, with the formula of Polyak and Viro as the definition
+    of the invariant. That this formula computes the Casson invariant of the
+    knot is not proved here.
+    A knot invariant is replaced by its values on the star diagrams, the
+    closed plane polygons with 2n+1 straight strands that join the tips of
+    the petals. Every pair of strands has a bit, also the pairs of cyclic
+    neighbours, which do not cross. For an invariant these bits have no
+    effect, and an alternating sum that contains one of them vanishes.
+    The fields `rotate` and `remove` are required only for choices that come
+    from distinct heights. The paper proves the limit law with stochastic
+    integrals. The proof here cuts the knot into blocks and uses the central
+    limit theorem for independent random vectors.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    AI systems reviewed the paper and the statements. No human specialist has
+    read them, and no peer review is claimed. A search of the web and arXiv
+    on 22 to 25 December 2026 found no earlier proof of the conjecture.
+    MathSciNet and zbMATH were not searched. A search of Mathlib, Tau Ceti,
+    Prove2Me and Palomar on 23 December 2026 found no other formalization.
+    This does not establish novelty.
+
+alignment:
+  namespace: "RandomPetal"
+  statements:
+    - {source: "Theorem 1(a) for petal diagrams, one invariant, with three known facts as hypotheses", lean: "RandomPetal.petal_limit_law", module: "Solution", status: "proved"}
+    - {source: "Proposition 8 without the formula for the coefficients, with three known facts as hypotheses", lean: "RandomPetal.petal_moment_polynomial", module: "Solution", status: "proved"}
+    - {source: "Not in the paper, the three facts for the Casson invariant", lean: "RandomPetal.casson_facts", module: "Solution", status: "proved"}
+    - {source: "Theorem 1(a) for petal diagrams and the Casson invariant", lean: "RandomPetal.casson_limit_law", module: "Solution", status: "proved"}
+    - {source: "Even-Zohar, Hass, Linial and Nowik, mean of the Casson invariant", lean: "RandomPetal.mean_casson", module: "Solution", status: "proved"}
+    - {source: "Check of the definition on the trefoil", lean: "RandomPetal.casson_trefoil", module: "Solution", status: "proved"}
+
+acknowledgements: >-
+  The proofs use Lean 4 and Mathlib. The conjecture is due to Even-Zohar,
+  Hass, Linial and Nowik.

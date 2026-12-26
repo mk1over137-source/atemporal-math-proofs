@@ -11,6 +11,7 @@ Each paper has its own Lean project, pinned dependencies and Palomar comparison.
 | [A Lean proof of Yong Li’s Lieb–Oxford bound and a numerical refinement](https://hexagonmath.org/2612.05146v1) | [lieb-oxford-li](proofs/lieb-oxford-li/) | [3](proofs/lieb-oxford-li/Challenge.lean) | [Solution](proofs/lieb-oxford-li/Solution.lean) |
 | [Sharp Dirichlet energy bounds for two-point oscillations of Lipschitz functions on nested balls](https://hexagonmath.org/2612.05614v1) | [lieb-oxford-neumann](proofs/lieb-oxford-neumann/) | [18](proofs/lieb-oxford-neumann/Challenge.lean) | [Solution](proofs/lieb-oxford-neumann/Solution.lean) |
 | [Linking number, signature and writhe of random two-component two-bridge links](https://hexagonmath.org/2612.08000v1) | [writhe](proofs/writhe/) | [21](proofs/writhe/Challenge.lean) | [Solution](proofs/writhe/Solution.lean) |
+| [Limit laws for finite type invariants of random knots](https://hexagonmath.org/2612.08006v1), the petal model, conditional on three stated properties and unconditional for the Casson invariant | [random-knots](proofs/random-knots/) | [6](proofs/random-knots/Challenge.lean) | [Solution](proofs/random-knots/Solution.lean) |
 
 ## Check a proof
 
