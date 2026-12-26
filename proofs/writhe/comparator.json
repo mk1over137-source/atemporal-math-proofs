@@ -1,0 +1,32 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TwoBridge.word_of_link",
+    "TwoBridge.two_components_iff",
+    "TwoBridge.same_link_iff",
+    "TwoBridge.same_invariants",
+    "TwoBridge.halves_exact",
+    "TwoBridge.signature_eq",
+    "TwoBridge.classical_sums",
+    "TwoBridge.state_circles",
+    "TwoBridge.average_letters",
+    "TwoBridge.mass_one",
+    "TwoBridge.joint_local_limit",
+    "TwoBridge.joint_support",
+    "TwoBridge.joint_convergence",
+    "TwoBridge.signature_local_limit",
+    "TwoBridge.linking_local_limit",
+    "TwoBridge.average_local_limit",
+    "TwoBridge.variances",
+    "TwoBridge.predicted_average",
+    "TwoBridge.predicted_variance",
+    "TwoBridge.predicted_local_limit",
+    "TwoBridge.predicted_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
