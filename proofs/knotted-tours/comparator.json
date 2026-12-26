@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KnottedTours.regular_position",
+    "KnottedTours.gauss_bounds",
+    "KnottedTours.gauss_explicit",
+    "KnottedTours.casson_bounds",
+    "KnottedTours.knot_types",
+    "KnottedTours.knot_explicit",
+    "KnottedTours.examples",
+    "KnottedTours.linking_rank",
+    "KnottedTours.linking_infinite_rank"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
