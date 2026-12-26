@@ -1,0 +1,217 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "Counting cancellable petal permutations"
+  description: >-
+    A petal diagram describes a knot by a permutation of N = 2n+1 heights.
+    Two entries that are cyclic neighbours in position and in height can be
+    deleted without changing the knot. A permutation is cancellable if some
+    sequence of deletions leaves one entry. Even-Zohar, in joint work with
+    Hass, Linial and Nowik, asked in 2018 for the number F_N of cancellable
+    permutations. This project proves an exact recurrence for F_N, the
+    growth rate 27 of F_N / n!, explicit bounds for every n, and the
+    constant of the stretched exponential: log(F_N / (27^n n!)) divided by
+    n^(1/3) tends to 3 (3/16)^(1/3) a, where a = -2.338... is the largest
+    zero of the Airy function. It also proves that the star polygon of a
+    cancellable permutation of at least three entries is unknotted in the
+    three-sphere. Mathlib has no
+    Airy function, so the zero is described by the differential equation,
+    and existence and uniqueness are proved. That the star polygon is the
+    knot of the petal diagram is standard and not proved.
+  authors: ["Mohan Kolli"]
+  responsible_maintainers: ["Mohan Kolli"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO", "math.GT"]
+  msc2020: ["05A16", "05A15", "57K10", "68V20"]
+
+sources:
+  - title: "The number of cancellable petal permutations"
+    authors: ["Mohan Kolli"]
+    id: "https://hexagonmath.org/2612.08439v1"
+    type: "paper"
+    relationship: "formalizes"
+    location: >-
+      Theorem 1, Theorem 2, Theorem 4 for F_N, the limit that follows from
+      Theorem 3(iii), and the first inequality of Corollary 5 for the star
+      polygon
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+    note: >-
+      Hexagon preprint of 26 December 2026, without peer review. The error
+      term O(log n) in the exponent, the asymptotic formula for matched words
+      and the passage from the petal diagram to the star polygon are proved
+      only in the paper.
+  - title: "Knots and permutations"
+    authors: ["C. Even-Zohar", "J. Hass", "N. Linial", "T. Nowik"]
+    id: "https://2018.permutationpatterns.com/docs/pp2018-program.pdf"
+    type: "other"
+    relationship: "background"
+    location: "Permutation Patterns 2018, conference program, pages 77 and 78, Question 7"
+    note: "The source of the question."
+  - title: "Knots and permutations, slides of the talk"
+    authors: ["C. Even-Zohar", "J. Hass", "N. Linial", "T. Nowik"]
+    id: "https://2018.permutationpatterns.com/slides/Even-Zohar.pdf"
+    type: "other"
+    relationship: "background"
+    location: "Slide 34"
+    note: >-
+      Places the number between 8^n n! and 32^n n! up to polynomial factors.
+  - title: "The distribution of knots in the Petaluma model"
+    authors: ["C. Even-Zohar", "J. Hass", "N. Linial", "T. Nowik"]
+    id: "arXiv:1706.06571"
+    type: "paper"
+    relationship: "background"
+    location: "Theorem 5"
+    note: "The probability of the unknot in the petal model tends to zero."
+  - title: "Invariants of random knots and links"
+    authors: ["C. Even-Zohar", "J. Hass", "N. Linial", "T. Nowik"]
+    id: "arXiv:1411.3308"
+    type: "paper"
+    relationship: "background"
+    location: "Figure 4"
+    note: "The petal model of random knots and the star diagram."
+  - title: "Knot projections with a single multi-crossing"
+    authors: ["C. Adams", "T. Crawford", "B. DeMeo", "M. Landry", "A. T. Lin", "M. Montee", "S. Park", "S. Venkatesh", "F. Yhee"]
+    id: "arXiv:1208.5742"
+    type: "paper"
+    relationship: "background"
+    location: "Section 5"
+    note: >-
+      Petal diagrams, the deletion of two strands, and an unknot that is not
+      cancellable.
+  - title: "Bounds on übercrossing and petal numbers for knots"
+    authors: ["C. Adams", "O. Capovilla-Searle", "J. Freeman", "D. Irvine", "S. Petti", "D. Vitek", "A. Weber", "S. Zhang"]
+    id: "arXiv:1311.0526"
+    type: "paper"
+    relationship: "background"
+    location: "After Definition 2"
+    note: "The move of the top strand to the bottom."
+  - title: "Some petal diagrams of the unknot are hard"
+    authors: ["A. Vernitski"]
+    id: "arXiv:2610.01596"
+    type: "paper"
+    relationship: "background"
+    location: "Result B"
+    note: "The number of unknots with seven and with nine petals."
+  - title: "A Reidemeister type theorem for petal diagrams of knots"
+    authors: ["L. Colton", "C. Glover", "M. Hughes", "S. Sandberg"]
+    id: "arXiv:1812.08930"
+    type: "paper"
+    relationship: "background"
+    location: "Corollary 5"
+    note: >-
+      The deletion of two neighbouring strands whose heights differ by one.
+      The pair of the lowest and the highest strand needs in addition the
+      move of the top strand to the bottom, arXiv:1311.0526.
+  - title: "Compacted binary trees admit a stretched exponential"
+    authors: ["A. Elvey Price", "W. Fang", "M. Wallner"]
+    id: "arXiv:1908.11181"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      The method for the exact constant: explicit comparison functions made
+      from the Airy function for a recurrence of this kind.
+  - title: "Asymptotics of relaxed k-ary trees"
+    authors: ["M. Ghosh Dastidar", "M. Wallner"]
+    id: "arXiv:2404.08415"
+    type: "paper"
+    relationship: "background"
+    location: "Theorem 1"
+    note: >-
+      The same kind of factor for a family of walks that contains, read
+      backwards, a walk with the steps -1 and +2.
+  - title: "Maximal displacement of a branching random walk in time-inhomogeneous environment"
+    authors: ["B. Mallein"]
+    id: "arXiv:1307.4496"
+    type: "paper"
+    relationship: "background"
+    location: "Theorem 2.1"
+    note: >-
+      A general theorem on random walks that suggests the value of the
+      constant. It does not apply directly.
+
+related_formalizations:
+  - id: "doi:10.5281/zenodo.25658572"
+    relationship: "adapts"
+    note: >-
+      The same author's archive for the paper. This version uses the Lean
+      module system and keeps eleven statements apart from their proofs.
+
+status:
+  scope: >-
+    Eleven compared theorems without hypotheses that stand for unproved
+    facts. They are the first seven values of F, a recurrence for every odd
+    size from 3 on, the growth rate and a bound with binomial coefficients, explicit
+    bounds and the exact constant of the stretched exponential, existence
+    and uniqueness of the solution of Airy's equation in the statement, the
+    embedding of the star polygon, its ambient isotopy to a great circle for
+    a cancellable permutation, and the meaning of the definition of
+    neighbours.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      tool_setup: >-
+        Developed the proofs of the recurrence, the values, the lower bound
+        for the growth rate and the ambient isotopies, and wrote their Lean
+        files and the one of the upper bound with binomial coefficients.
+      prompting_notes: "Mohan Kolli directed the work."
+    - method: "agent"
+      models: ["Anthropic Claude"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Supplied the value 27 of the growth rate and the idea behind the upper
+        bound with binomial coefficients in reviews. Developed the proofs of
+        the explicit bounds and of the exact constant,
+        wrote their Lean files, changed the code to the Lean module system
+        and wrote the statements in Challenge.lean.
+      prompting_notes: "Mohan Kolli directed the work."
+
+fidelity:
+  divergences: >-
+    The source describes a deletion on a list of heights that is ranked again
+    after each step. Here the entries keep their names and ranks, and two
+    entries are neighbours if no pair of the remaining entries separates
+    them. By `neighbours_iff` one of the two arcs between them is then empty. Adjacency is cyclic in
+    position and in height. The arc condition is the same as neighbouring ranks
+    after the remaining entries are ranked again, which is elementary and not
+    stated in Lean. The Airy function is replaced by a solution of
+    Airy's equation with a zero to the right of which it is positive and
+    bounded. The knot of a petal diagram is replaced by its star polygon with
+    straight strands. The paper has an error term O(log n) in the exponent, where
+    Lean has the limit.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    AI systems reviewed the statements. No human
+    specialist has read them, and no peer review is claimed. A search of the
+    web and arXiv from 24 to 26 December 2026 found no earlier answer to the
+    question. A search of Mathlib, Tau Ceti, Prove2Me and Palomar on
+    26 December 2026 found no other formalization. This does not establish novelty.
+
+alignment:
+  namespace: "CancellablePetal"
+  statements:
+    - {source: "Meaning of the definition of neighbours", lean: "CancellablePetal.neighbours_iff", module: "Solution", status: "proved"}
+    - {source: "The first seven values", lean: "CancellablePetal.values", module: "Solution", status: "proved"}
+    - {source: "Exact recurrence", lean: "CancellablePetal.recurrence", module: "Solution", status: "proved"}
+    - {source: "Growth rate, an answer to Question 7 on the exponential scale", lean: "CancellablePetal.growth", module: "Solution", status: "proved"}
+    - {source: "Upper bound for every size", lean: "CancellablePetal.finite_bound", module: "Solution", status: "proved"}
+    - {source: "Existence of the solution of Airy's equation and enclosure of its zero", lean: "CancellablePetal.airy_exists", module: "Solution", status: "proved"}
+    - {source: "Uniqueness of this solution", lean: "CancellablePetal.airy_unique", module: "Solution", status: "proved"}
+    - {source: "Constant of the stretched exponential", lean: "CancellablePetal.stretched_exponential", module: "Solution", status: "proved"}
+    - {source: "Explicit bounds for every size", lean: "CancellablePetal.explicit_bounds", module: "Solution", status: "proved"}
+    - {source: "The star polygon is an embedded circle", lean: "CancellablePetal.star_circle", module: "Solution", status: "proved"}
+    - {source: "Cancellable permutations give the unknot", lean: "CancellablePetal.cancellable_unknot", module: "Solution", status: "proved"}
+
+acknowledgements: >-
+  The proofs use Lean 4 and Mathlib. The question is due to Even-Zohar, Hass,
+  Linial and Nowik.

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CancellablePetal.neighbours_iff",
+    "CancellablePetal.values",
+    "CancellablePetal.recurrence",
+    "CancellablePetal.growth",
+    "CancellablePetal.finite_bound",
+    "CancellablePetal.airy_exists",
+    "CancellablePetal.airy_unique",
+    "CancellablePetal.stretched_exponential",
+    "CancellablePetal.explicit_bounds",
+    "CancellablePetal.star_circle",
+    "CancellablePetal.cancellable_unknot"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
