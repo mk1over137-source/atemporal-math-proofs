@@ -16,6 +16,7 @@ Each paper has its own Lean project, pinned dependencies and Palomar comparison.
 | [The sharp constant for reducing quantum state discrimination to pairs](https://hexagonmath.org/2612.08558v1) | [pairwise-errors](proofs/pairwise-errors/) | [11](proofs/pairwise-errors/Challenge.lean) | [Solution](proofs/pairwise-errors/Solution.lean) |
 | [Local limits for the Casson invariant and knotting in spatial complete graphs](https://hexagonmath.org/2612.08551v1), straight embeddings, three of the nine statements conditional on two cited facts about the Casson invariant | [knotted-tours](proofs/knotted-tours/) | [9](proofs/knotted-tours/Challenge.lean) | [Solution](proofs/knotted-tours/Solution.lean) |
 | [Sharp Lieb–Oxford and free-energy bounds for the one-dimensional log gas](https://hexagonmath.org/2612.09804v1) | [log-gas-1d](proofs/log-gas-1d/) | [17](proofs/log-gas-1d/Challenge.lean) | [Solution](proofs/log-gas-1d/Solution.lean) |
+| [Pairwise FCC crystallization for localized radial interactions](https://atemporalresearch.org/pairwise-fcc) | [pairwise-fcc](proofs/pairwise-fcc/) | [8](proofs/pairwise-fcc/Challenge.lean) | [Solution](proofs/pairwise-fcc/Solution.lean) |
 
 ## Check a proof
 
@@ -27,7 +28,7 @@ lake exe cache get
 lake build Solution Challenge
 ```
 
-Each Challenge file contains statement placeholders. The corresponding Solution imports the completed proofs. The workflow calls Palomar’s full mechanical check separately for each project on the same commit. Each project has its own comparator.json. The workflow checks the formal statements and does not submit or register them.
+Each Challenge file contains statement placeholders. The corresponding Solution imports the completed proofs. The FCC project uses a separate Palomar preflight on the fcc-v21 branch. The shared workflow checks the other ten projects. Each project has its own comparator.json. The workflow checks the formal statements and does not submit or register them.
 
 ## Attribution
 

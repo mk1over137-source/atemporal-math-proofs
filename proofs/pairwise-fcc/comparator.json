@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PairwiseFCC.crystallization",
+    "PairwiseFCC.coercivity",
+    "PairwiseFCC.smoothExample",
+    "PairwiseFCC.widthBound",
+    "PairwiseFCC.reconstruction",
+    "PairwiseFCC.massBound",
+    "PairwiseFCC.axialCosts",
+    "PairwiseFCC.deficientSites"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

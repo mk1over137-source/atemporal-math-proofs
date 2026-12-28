@@ -1,0 +1,243 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Pairwise FCC crystallization for localized radial interactions"
+  authors: ["Mohan Kolli"]
+  responsible_maintainers: ["Mohan Kolli"]
+  license: "Apache-2.0"
+  description: >-
+    Which arrangements of points minimize a radial pair energy in three dimensions
+    without an imposed density? For a class with a sufficiently narrow well we prove
+    that the infimum over N distinct points exceeds N times the face-centred cubic
+    (FCC) bulk energy by an amount bounded above and below by positive constants
+    times N^(2/3). At fixed well parameter the constants are uniform in the admissible
+    potential and all sufficiently small widths. FCC balls approach this bulk value
+    per point. Among periodic sets, equality characterizes rigid images of FCC.
+    For separated configurations a further bound controls missing contacts, local
+    hexagonal environments and strain. The class contains smooth interactions with
+    an exact attractive inverse-eighth-power tail. Its admissible widths below one
+    tenth are necessarily less than 5.6 times 10^(-8). A separate theorem on the
+    reference lattice reconstructs first variations of long bonds by unit bonds
+    within a tube of radius sqrt(2), with bounded coefficients and total absolute
+    mass of linear order. We give the exact optimal mass and least peak at that
+    mass along a cubic axis.
+
+classification:
+  arxiv: ["math-ph", "math.MG"]
+  msc2020: ["82B21", "74G65", "52C17", "74N05"]
+
+sources:
+  - title: "Pairwise FCC crystallization for localized radial interactions"
+    authors: ["Mohan Kolli"]
+    type: "paper"
+    id: "https://hexagonmath.org/2612.10236v1"
+    relationship: "formalizes"
+    location: "Theorems 1 and 2, Proposition 12.1, Section 2.2, P06, P37 and P38"
+    author_endorsement: "participated"
+    note: >-
+      Theorem 1, Theorem 2, Proposition 12.1 and the estimates identified below.
+      The paper and Lean development were prepared together.
+  - title: "Face-centered cubic crystallization of atomistic configurations"
+    authors: ["L. C. Flatley", "F. Theil"]
+    type: "paper"
+    id: "doi:10.1007/s00205-015-0862-1"
+    relationship: "adapts"
+    note: >-
+      Section 2.1 of arXiv:1407.0692v1 suggests removing the three-body interaction.
+      The pair result here changes the well condition. The textual comparison
+      in P05 concerns the preprint and accepted manuscript.
+  - title: "3D Crystallization Proved for Steep Lennard-Jones Potentials; Pressure Flips Hexagonal Crystals to Cubic"
+    authors: ["Dave Goel"]
+    type: "paper"
+    id: "doi:10.5281/zenodo.25550593"
+    relationship: "adapts"
+    note: >-
+      Fixed patches, cell rigidity, stacking, shell correspondence, and the
+      coordinate exit and projection argument. The model here has a different
+      interaction class and the free-space comparison selects FCC.
+  - title: "Four common neighbours of two touching atoms"
+    type: "other"
+    id: "https://github.com/bigdog69-lab/open-math-agents/tree/14d5320024ad869589bf68b3d46ccf25826f0949/research/chemistry/four-neighbours-lean"
+    contributors:
+      - name: "@nlhoahiep"
+        role: "Problem formulation and neighbour definition"
+      - name: "@drdedge"
+        role: "Intermediate statements and geometric reduction"
+      - name: "@bigdog69-lab"
+        role: "Finite reductions, search and Lean proofs with OpenAI Codex"
+    relationship: "adapts"
+    note: "Two certified spherical estimates enter the proof of the local star classification."
+  - title: "A proof of Fejes Tóth's conjecture on sphere packings with kissing number twelve"
+    authors: ["T. C. Hales"]
+    type: "paper"
+    id: "arXiv:1209.6043"
+    relationship: "background"
+    note: "The development proves the classification it needs by a different route."
+  - title: "Packing twelve spherical caps to maximize tangencies"
+    authors: ["L. Flatley", "A. Tarasov", "M. Taylor", "F. Theil"]
+    type: "paper"
+    id: "doi:10.1016/j.cam.2013.03.036"
+    relationship: "background"
+    note: "Prior classification of the two stars under the four-contact condition."
+  - title: "A theorem on geometric rigidity and the derivation of nonlinear plate theory from three-dimensional elasticity"
+    authors: ["G. Friesecke", "R. D. James", "S. Müller"]
+    type: "paper"
+    id: "doi:10.1002/cpa.10048"
+    relationship: "background"
+    note: "Scale-uniform squared rotation estimate applied to balls through Conti's formalization."
+  - title: "The kissing problem in three dimensions"
+    authors: ["O. R. Musin"]
+    type: "paper"
+    id: "arXiv:math/0410324"
+    relationship: "background"
+    note: "The kissing bound follows Musin's method via Wrzos's reduction."
+  - title: "FCC crystallization for steep repulsive pair potentials"
+    authors: ["Brandon Yates"]
+    type: "paper"
+    id: "doi:10.5281/zenodo.25513461"
+    relationship: "background"
+    note: "Earlier equivariant squared-length reconstruction and energy comparisons."
+  - title: "Initial FCC manuscript"
+    type: "other"
+    id: "https://github.com/WillyNilsson/open-math-agents/blob/77a3bdb4ec440f7edf3625abc2d50d9c96ae0705/research/pc6135_fcc/MANUSCRIPT.md"
+    relationship: "background"
+    note: "W. Nilsson project. Related smooth construction and deletion argument."
+  - title: "A first-order gas–crystal transition for a radial pair potential in three dimensions"
+    authors: ["Xulei Sun"]
+    type: "paper"
+    id: "doi:10.5281/zenodo.25692426"
+    relationship: "background"
+    note: "Finite-range hard-core result on tori with a grand-energy correction."
+  - title: "An atomic certificate for triangular-lattice universal optimality"
+    authors: ["OpenAI"]
+    type: "other"
+    id: "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/090.md"
+    relationship: "background"
+    location: "Lean result 090, Universal.lean"
+    note: >-
+      Planar density-one comparison for nonnegative completely monotone functions
+      of squared distance. It does not distinguish three-dimensional close-packed
+      stackings or provide a proof step for the interaction class considered here.
+
+related_formalizations:
+  - id: "doi:10.5281/zenodo.25714455"
+    relationship: "adapts"
+    note: >-
+      The v21 Lean companion accompanying the article is the source of the port
+      to Lean's module system. Original standalone Lean ZIP SHA-256
+      d7de71c81d6726776ed230d56147f60112a8ecb8afa9e22559c5ddf4ac55b6b7.
+  - id: "https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/tree/88417dd9481d309e49e7894b95a5f721a6781aad/lean"
+    relationship: "adapts"
+    note: >-
+      Five FccGoel modules adapt the star-to-layer proof. The surface estimate
+      also follows the counting approach of Exposed.lean and Projection.lean.
+  - id: "https://github.com/bigdog69-lab/open-math-agents/tree/14d5320024ad869589bf68b3d46ccf25826f0949/research/chemistry/four-neighbours-lean"
+    relationship: "adapts"
+    note: "352 certificate and support modules, plus the geometric bridge in FccShellReduction."
+  - id: "https://github.com/Pendzoncymisio/kissing-number-lean/tree/2e403b0d1afe84f41a90cb77d926bc31666a8972"
+    relationship: "adapts"
+    note: "Marek Wrzos's Musin reduction with different final three- and four-point estimates."
+  - id: "https://github.com/sergioconti/rigidity/tree/c67183651842cb267e2e4c786532ad6e18a03543"
+    relationship: "adapts"
+    note: "Sergio Conti's rigidity and Sobolev modules. See also arXiv:2612.14730."
+  - id: "https://github.com/scottnarmstrong/DeGiorgi/tree/4c1b307"
+    relationship: "builds-on"
+    note: "Scott Armstrong and Julia Kempe's Sobolev development via Conti. See arXiv:2604.05984."
+
+status:
+  scope: >-
+    Eight comparisons on the interaction class, free-space energy, periodic equality,
+    separated sets, boundary size, long bonds and axial optima. There is no claim
+    of a finite minimizing shape, a positive-temperature result, or a solution of
+    the exact class in the Flatley–Theil paper. The width assertion is a necessary
+    condition and gives no sufficient numerical cutoff.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      framework: "Codex"
+      tool_setup: >-
+        Developed the argument, prepared the manuscript, wrote and adapted Lean
+        proofs, compared the literature, and prepared the module port and Comparator
+        statements. Separate AI instances attacked the proof and compared statements.
+      prompting_notes: "Mohan Kolli directed the research, requested adversarial checks and selected the release."
+    - method: "agent"
+      models: ["Anthropic Claude"]
+      tool_setup: >-
+        Reviewed earlier proof versions, suggested the numerical width restriction,
+        checked the original development independently and highlighted related work.
+    - method: "agent"
+      models: ["Google Gemini"]
+      tool_setup: "Edited the presentation and attribution of an earlier article and companion."
+  notes: >-
+    AI systems contributed substantially to the mathematics and formalization.
+    Human direction and publication responsibility belong to Mohan Kolli.
+    Exact model variants are not known for every contribution.
+
+review:
+  status: "agent-reviewed"
+  reviewers: ["OpenAI Codex", "Anthropic Claude"]
+  notes: >-
+    Independent AI readers checked the mathematical argument and the Lean statements
+    on versions preceding this module port. The original v21 run compiled, linted,
+    audited and kernel-replayed all 645 development modules in one pass.
+    This report describes that review history. No human review of the proof or
+    independent human specialist endorsement has been reported.
+
+fidelity:
+  divergences: >-
+    The proof uses least squares for one cell estimate and a finite path in a
+    tube for a trace estimate. The periodic proof averages a nonnegative site cost
+    over period shifts. The final theorem uses a weaker boundary constant than the
+    separately proved P38 bound. The historical P05 comparison, first bump example
+    in P06 and common-refinement explanation in P41 remain written arguments.
+    The formal proof supplies the second P06 family and covers each valid periodic
+    presentation directly. No additional mathematical premises are assumed.
+
+alignment:
+  namespace: "PairwiseFCC"
+  statements:
+    - source: "Theorem 1"
+      lean: "PairwiseFCC.crystallization"
+      module: "Solution"
+      status: "proved"
+      note: "The two-sided infimum estimate holds for every positive population. The period map is invertible and the finite motif is nonempty with no repetitions modulo periods."
+    - source: "P37"
+      lean: "PairwiseFCC.coercivity"
+      module: "Solution"
+      status: "proved"
+      note: "The collar is fixed before the well parameter. Configurations here must be nonempty and separated."
+    - source: "P06, second example"
+      lean: "PairwiseFCC.smoothExample"
+      module: "Solution"
+      status: "proved"
+      note: "For every fixed positive well parameter there are smooth admissible potentials at each sufficiently small width, with the exact attractive tail from radius three."
+    - source: "Section 2.2"
+      lean: "PairwiseFCC.widthBound"
+      module: "Solution"
+      status: "proved"
+      note: "Positive width below one tenth and admissibility imply width below 56 divided by a billion."
+    - source: "Theorem 2"
+      lean: "PairwiseFCC.reconstruction"
+      module: "Solution"
+      status: "proved"
+      note: "One coefficient family works for all velocities and is equivariant under the point group. Each coefficient is bounded and the absolute sum is at most a constant times length."
+    - source: "Theorem 2, lower bound"
+      lean: "PairwiseFCC.massBound"
+      module: "Solution"
+      status: "proved"
+      note: "Every unit-edge representation has signed sum equal to the represented length and at least that much absolute mass."
+    - source: "Proposition 12.1"
+      lean: "PairwiseFCC.axialCosts"
+      module: "Solution"
+      status: "proved"
+      note: "On a positive coordinate axis, the smallest absolute mass is three times length. The least peak among mass minimizers is the square root of two divided by four."
+    - source: "P38"
+      lean: "PairwiseFCC.deficientSites"
+      module: "Solution"
+      status: "proved"
+      note: "The number of deficient sites is at least (1−α)² N^(2/3)/4 and at most the total missing contacts, for nonempty separated configurations at sufficiently small width."

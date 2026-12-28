@@ -7,3 +7,7 @@ Each project preserves its original NOTICE and source acknowledgements.
 The Lieb–Oxford projects include adaptations of Gunnar K. Pálsson’s work.
 See their PALSSON-NOTICE and PALSSON-ORIGINALS.txt files for provenance.
 The papers and external dependencies retain their respective licenses.
+
+Pairwise FCC incorporates work from the four-neighbours project, Sergio Conti,
+Scott Armstrong, Julia Kempe, Dave Goel and Marek Wrzos. See the notices and
+source history in proofs/pairwise-fcc/NOTICE and proofs/pairwise-fcc/PROVENANCE.md.
