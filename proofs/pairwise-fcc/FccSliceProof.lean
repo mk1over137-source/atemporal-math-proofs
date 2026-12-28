@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccEstimates
 public import FccBond
 
 /-! P26. Dilation and integration of the coefficients on a finite segment partition. -/

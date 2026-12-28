@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccType
 public import FccCharts
 
 /-! P27. Spread each site's directed contact strain over a fixed ball at its chosen

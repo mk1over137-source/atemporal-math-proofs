@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccRigidInput
 public import FccDefectCell
 import FccDefectWeights
 import FccRetained

@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccDefectCell
 public import FccChanges
 
 /-! P30–P36. Gather the linear cost first at physical edges and then by shell. -/

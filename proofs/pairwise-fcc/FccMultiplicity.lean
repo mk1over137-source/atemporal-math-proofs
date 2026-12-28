@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccNarrow
 public import FccCollar
 
 /-! P30. Every physical edge in the strain is counted at most cubically many times. -/

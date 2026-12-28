@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccRootSum
 public import FccCharts
 import FccIdeal
 import FccOverlap

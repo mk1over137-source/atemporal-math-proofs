@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccInterfaces
 public import FccSkew
 
 /-! P12. The octahedral kernel in a frame of opposite half-diagonals. -/

@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccGoelLayer
 public import FccGoelHex
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 

@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccGrid
 public import FccTaylor
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 

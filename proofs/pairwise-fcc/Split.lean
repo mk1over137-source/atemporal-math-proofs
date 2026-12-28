@@ -6,6 +6,8 @@
 -- FCC registry port, 28 December 2026. Added module visibility and public imports.
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import Rank
 public import Validate
 
 @[expose] public section

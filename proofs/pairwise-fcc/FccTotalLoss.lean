@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccExtendPieces
 public import FccForce
 
 /-! P33. Sum the boundary discrepancy only over complete reference shells. -/

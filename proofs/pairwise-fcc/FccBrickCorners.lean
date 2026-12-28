@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccPeriod
 public import FccBrick
 
 /-! An integer certificate for any four corners after an even translation and

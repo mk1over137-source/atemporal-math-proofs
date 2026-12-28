@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccSurfaceGrid
 public import FccInterpolant
 
 /-! Check both clauses of the frozen interpolation condition, universally over

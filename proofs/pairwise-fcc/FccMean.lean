@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccLengthProof
 public import FccCharts
 
 /-! P26. Finite averaging after the edge coefficients have been pulled back to one support. -/

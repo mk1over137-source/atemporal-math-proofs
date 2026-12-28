@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccGrowFit
 public import FccChordUniform
 
 /-! Uniform operator control from affine nodal errors on a mesh simplex. -/

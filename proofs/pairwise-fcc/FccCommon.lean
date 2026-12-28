@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccAxial
 public import FccCentres
 
 /-! P23. Use a common collar by enlarging the cutoff in the good-site test. -/

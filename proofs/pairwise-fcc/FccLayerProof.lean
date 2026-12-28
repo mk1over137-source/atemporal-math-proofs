@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccSliceProof
 public import FccStack
 import Mathlib.Tactic.Ring
 

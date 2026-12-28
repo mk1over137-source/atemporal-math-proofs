@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccOctaKernel
 public import FccBallMean
 
 /-! P20. Compare means on dyadic subballs down to an arbitrary continuity scale. -/

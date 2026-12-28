@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccCapHigh
 public import FccShellProof
 
 /-! P36. Subtract the unit shell from the stress sum and sum the contact support inequality. -/

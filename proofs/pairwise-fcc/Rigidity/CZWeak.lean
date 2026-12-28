@@ -7,6 +7,8 @@ Authors: Sergio Conti
 -- FCC registry port, 28 December 2026. Added module visibility and public imports.
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import Sobolev.MeyersSerrin
 public import Rigidity.CZDecomposition
 
 @[expose] public section

@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccShellProof
 public import FccEstimates
 
 /-! P38. A point on the boundary supplies a new contact at any touching centre. -/

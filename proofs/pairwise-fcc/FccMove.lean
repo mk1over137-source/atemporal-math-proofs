@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccRetained
 public import FccWord
 
 /-! P32. Propagate the same change of coordinates over a complete patch. -/

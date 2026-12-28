@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccOpposites
 public import FccCharts
 import Mathlib.Analysis.Convex.Integral
 

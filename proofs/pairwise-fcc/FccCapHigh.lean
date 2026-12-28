@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccAffine
 public import FccCapData
 
 /-! Affine upper bounds on the quadratic mass in the rescaled Musin cap. -/

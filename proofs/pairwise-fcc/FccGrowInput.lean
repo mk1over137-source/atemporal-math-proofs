@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccTetra
 public import FccMatchRaw
 
 /-! P11. Propagation across triangular faces in the inner Barlow patch. -/

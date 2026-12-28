@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccStarGrow
 public import FccGoelHex
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
 

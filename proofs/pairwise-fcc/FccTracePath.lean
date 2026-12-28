@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccBrick
 public import FccNonlinear
 import FccWord
 import FccGrid

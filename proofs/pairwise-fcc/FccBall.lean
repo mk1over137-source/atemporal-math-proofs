@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccContactEstimate
 public import FccUpper
 public import Mathlib.Analysis.Normed.Group.Tannery
 

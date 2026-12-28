@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccBall
 public import FccMesh
 import all FccDiscrete
 import Mathlib.Combinatorics.Enumerative.DoubleCounting

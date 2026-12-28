@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccLineSlice
 public import FccGlue
 public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
 

@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccWeight
 public import FccClaim
 public import Mathlib.Data.Set.Card
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace

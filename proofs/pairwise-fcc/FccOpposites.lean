@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccSkew
 public import FccCharts
 
 /-! P12. Group the six vertices of an octahedral unit cell into opposite pairs. -/

@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccSymmetry
 public import FccCharts
 
 /-! P26. Transport of bond differentials and their supporting edges under isometries. -/

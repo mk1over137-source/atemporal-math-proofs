@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccCapBudget
 public import FccGrid
 
 /-! Halving vectors of squared length two gives precisely the nearest grid offsets.

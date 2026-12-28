@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccTransmit
 public import FccRigidInput
 import Mathlib.Analysis.Convex.Measure
 import Mathlib.Analysis.Calculus.FDeriv.Add

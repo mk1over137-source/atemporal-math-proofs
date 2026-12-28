@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccTransferBall
 public import FccPoincarePieces
 import FccCover
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic

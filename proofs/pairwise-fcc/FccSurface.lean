@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccExposure
 public import FccEstimates
 
 /-! P38. Transfer the area bounds to the separated surface count. -/

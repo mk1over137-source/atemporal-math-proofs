@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccFourGaps
 public import FccRingDefs
 
 /-! Choosing three contacts besides a specified one and ordering their arguments. -/

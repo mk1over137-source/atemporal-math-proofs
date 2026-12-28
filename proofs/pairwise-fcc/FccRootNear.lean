@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccFindHexagon
 public import FccRootSum
 
 /-! P32. Compare active radii on a whole shell near a deep contact. -/

@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccCross
 public import FccAxial
 
 /-! Axial coordinates in the same normalized lattice as the energy problem. -/

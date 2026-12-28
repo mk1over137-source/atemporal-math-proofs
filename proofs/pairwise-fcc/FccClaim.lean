@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccCover
 public import FccSpec
 public import Mathlib.Analysis.Calculus.Taylor
 

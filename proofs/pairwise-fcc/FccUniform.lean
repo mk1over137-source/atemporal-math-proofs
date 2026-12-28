@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccReduction
 public import FccCellProof
 
 /-! P25. Uniform mass for projected derivatives on a fixed cell and simplex. -/

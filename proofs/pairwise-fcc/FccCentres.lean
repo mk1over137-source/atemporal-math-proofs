@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccShellWindow
 public import FccCollar
 
 /-! P23. Choose one chart per active centre and fix one distortion constant. -/

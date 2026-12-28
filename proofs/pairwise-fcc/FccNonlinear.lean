@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccMeshConstants
 public import FccLengthProof
 import Mathlib.Tactic.Abel
 

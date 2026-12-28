@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccRingCompletion
 public import FccGrid
 
 /-! P04. A seventh inverse power dominates both first moments away from the unit shell. -/

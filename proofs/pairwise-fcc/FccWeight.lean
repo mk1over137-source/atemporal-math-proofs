@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccBond
 public import FccSpec
 
 /-! A squared-distance test for uniqueness of weights.  Assign weight one half to

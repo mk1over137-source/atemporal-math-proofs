@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccKissingCore
 public import FccSpec
 public import FccBond
 public import Mathlib.Analysis.Calculus.FDeriv.Basic

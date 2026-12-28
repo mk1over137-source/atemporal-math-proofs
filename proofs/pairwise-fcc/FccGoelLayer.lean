@@ -4,6 +4,8 @@
 -- See third-party/goel/ for LICENSE, LICENSE-APACHE and NOTICE.
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccDescend
 public import FccGoelHex
 public import FccGoelStars
 

@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccGlue
 public import FccEstimates
 
 /-! Integer coordinates and exact low shell multiplicities in the unit FCC lattice. -/

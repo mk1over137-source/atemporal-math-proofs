@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccCapData
 public import FccEstimates
 import Mathlib.Analysis.MeanInequalitiesPow
 

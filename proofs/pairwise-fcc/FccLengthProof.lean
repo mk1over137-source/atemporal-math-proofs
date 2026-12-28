@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccMesh
 public import FccCharts
 import Mathlib.Tactic.LinearCombination
 

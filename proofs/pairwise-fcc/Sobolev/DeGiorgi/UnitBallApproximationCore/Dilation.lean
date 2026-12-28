@@ -2,6 +2,8 @@
 -- FCC registry port, 28 December 2026. Added module visibility and public imports.
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import Rigidity.PiolaSplit
 public import Sobolev.DeGiorgi.UnitBallApproximationCore.Rescaling
 
 @[expose] public section

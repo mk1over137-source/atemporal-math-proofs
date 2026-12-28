@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccBallChart
 public import FccTransmit
 
 /-! P33 and P36. Boundary losses in the linear term cost five inverse powers. -/

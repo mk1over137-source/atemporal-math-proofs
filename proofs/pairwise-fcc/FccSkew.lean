@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccMean
 public import FccCharts
 
 /-! P12. Extend the skew identity from a basis by real bilinearity. -/

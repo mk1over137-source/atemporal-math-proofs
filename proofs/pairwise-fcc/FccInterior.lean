@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccAllStars
 public import FccRootNear
 
 /-! P32. Exact interior coefficient at every physical contact. -/

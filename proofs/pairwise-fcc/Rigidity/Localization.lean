@@ -7,6 +7,8 @@ Authors: Sergio Conti
 -- FCC registry port, 28 December 2026. Added module visibility and public imports.
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import Rigidity.HarmonicRigidityScaled
 public import Rigidity.Whitney
 public import Rigidity.WhitneyPartition
 public import Rigidity.KornPoincare

@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccGoelStars
 public import FccLineSlice
 import Mathlib.MeasureTheory.Integral.Prod
 

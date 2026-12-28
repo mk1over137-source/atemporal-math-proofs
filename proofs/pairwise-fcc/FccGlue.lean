@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccFluxProof
 public import FccWeight
 public import Mathlib.Analysis.Convex.Combination
 

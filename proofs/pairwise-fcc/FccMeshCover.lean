@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccLimitReduction
 public import FccBrickCorners
 
 /-! Closed cover of space by four corner simplices and the central tetrahedron

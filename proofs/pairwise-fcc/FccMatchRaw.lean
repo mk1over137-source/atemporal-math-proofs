@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccQuantRotate
 public import FccCharts
 
 /-! P09 and P11. The matching data before and after the local quantitative estimate. -/

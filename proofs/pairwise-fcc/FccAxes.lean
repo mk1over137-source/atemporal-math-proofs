@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccPullback
 public import FccCharts
 import Mathlib.Geometry.Euclidean.EulerQuadrilateral
 import Mathlib.Geometry.Euclidean.PerpBisector

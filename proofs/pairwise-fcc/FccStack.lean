@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccClaim
 public import FccSpec
 
 /-! The stacking flux uses the sign convention of Goel, section 4.1, with H = 1 - f. -/

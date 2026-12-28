@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccTaylor
 public import FccMesh
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 

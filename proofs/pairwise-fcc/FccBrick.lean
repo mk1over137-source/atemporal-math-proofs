@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccPeriodRigid
 public import FccInterpolateCells
 
 /-! Choose either orientation of a grid cube so that its origin belongs to FCC. -/

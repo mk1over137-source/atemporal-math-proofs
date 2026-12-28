@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccPrune
 public import FccEstimates
 
 /-! A fixed mesh for the surface inequality. Count only points lying within half the

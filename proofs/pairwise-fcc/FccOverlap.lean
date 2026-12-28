@@ -1,5 +1,7 @@
 module
 
+-- FCC build scheduling only. Private dependency to bound concurrency.
+import FccBox
 public import FccCharts
 import FccGrid
 import Mathlib.Analysis.InnerProductSpace.Dual
