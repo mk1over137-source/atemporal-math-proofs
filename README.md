@@ -15,6 +15,7 @@ Each paper has its own Lean project, pinned dependencies and Palomar comparison.
 | [The number of cancellable petal permutations](https://hexagonmath.org/2612.08439v1) | [petal-count](proofs/petal-count/) | [11](proofs/petal-count/Challenge.lean) | [Solution](proofs/petal-count/Solution.lean) |
 | [The sharp constant for reducing quantum state discrimination to pairs](https://hexagonmath.org/2612.08558v1) | [pairwise-errors](proofs/pairwise-errors/) | [11](proofs/pairwise-errors/Challenge.lean) | [Solution](proofs/pairwise-errors/Solution.lean) |
 | [Local limits for the Casson invariant and knotting in spatial complete graphs](https://hexagonmath.org/2612.08551v1), straight embeddings, three of the nine statements conditional on two cited facts about the Casson invariant | [knotted-tours](proofs/knotted-tours/) | [9](proofs/knotted-tours/Challenge.lean) | [Solution](proofs/knotted-tours/Solution.lean) |
+| [Sharp Lieb–Oxford and free-energy bounds for the one-dimensional log gas](https://hexagonmath.org/2612.09804v1) | [log-gas-1d](proofs/log-gas-1d/) | [17](proofs/log-gas-1d/Challenge.lean) | [Solution](proofs/log-gas-1d/Solution.lean) |
 
 ## Check a proof
 

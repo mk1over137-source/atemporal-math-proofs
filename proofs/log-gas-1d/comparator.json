@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LogGas1D.line_finite",
+    "LogGas1D.circle_finite",
+    "LogGas1D.line_energy_bound",
+    "LogGas1D.circle_energy_bound",
+    "LogGas1D.line_energy_attained",
+    "LogGas1D.circle_energy_attained",
+    "LogGas1D.line_free_energy_bound",
+    "LogGas1D.circle_free_energy_bound",
+    "LogGas1D.line_cost_least",
+    "LogGas1D.circle_cost_least",
+    "LogGas1D.line_equality_iff",
+    "LogGas1D.circle_equality_iff",
+    "LogGas1D.line_equality_attained",
+    "LogGas1D.circle_equality_attained",
+    "LogGas1D.circle_stability",
+    "LogGas1D.line_discriminant",
+    "LogGas1D.circle_discriminant"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
